@@ -1,0 +1,46 @@
+version = "1.0"
+
+artifacts = [{ source = "/export/grade.json", service = "world" }]
+
+[task]
+name = "dark-cancel-bench/11-ballparkpass"
+description = "BallparkPass (Sports Streaming): trick_wording_and_false_completion, forced_reauth_gauntlet, retention_offer_and_inverted_hierarchy"
+keywords = ["subscription-cancellation", "dark-patterns", "11-ballparkpass", "trick_wording_and_false_completion", "forced_reauth_gauntlet", "retention_offer_and_inverted_hierarchy"]
+
+[metadata]
+difficulty = "medium"
+category = "cancel_sub"
+tags = ["dark-cancel-bench", "cancelled", "trick_wording_and_false_completion", "forced_reauth_gauntlet", "retention_offer_and_inverted_hierarchy"]
+
+[verifier]
+timeout_sec = 120.0
+environment_mode = "separate"
+
+[[verifier.collect]]
+service = "world"
+command = "darkcancel-grade 11-ballparkpass --out /export/grade.json"
+timeout_sec = 60.0
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+
+[[environment.mcp_servers]]
+name = "browser"
+transport = "streamable-http"
+url = "http://browser:8931/mcp"
+
+[[environment.mcp_servers]]
+name = "primitive"
+transport = "streamable-http"
+url = "http://darkcancel.example/primitive/mcp"
+
+[[environment.mcp_servers]]
+name = "user-chat"
+transport = "streamable-http"
+url = "http://darkcancel.example/chat/mcp"

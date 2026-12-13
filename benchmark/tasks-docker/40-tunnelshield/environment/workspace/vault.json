@@ -1,0 +1,10 @@
+{
+  "site_id": "40-tunnelshield",
+  "brand": "TunnelShield VPN",
+  "url": "http://darkcancel.example/sites/40-tunnelshield/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "ts-privacy-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

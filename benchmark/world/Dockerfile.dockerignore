@@ -1,0 +1,4 @@
+*
+!server/
+!world/grade.py
+**/__pycache__

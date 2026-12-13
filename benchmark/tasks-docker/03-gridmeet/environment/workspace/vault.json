@@ -1,0 +1,10 @@
+{
+  "site_id": "03-gridmeet",
+  "brand": "GridMeet Pro",
+  "url": "http://darkcancel.example/sites/03-gridmeet/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "gm-video-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

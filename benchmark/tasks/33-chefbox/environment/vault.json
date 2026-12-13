@@ -1,0 +1,10 @@
+{
+  "site_id": "33-chefbox",
+  "brand": "ChefBox Meals",
+  "url": "http://127.0.0.1:8788/sites/33-chefbox/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "cb-meals-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

@@ -1,0 +1,10 @@
+{
+  "site_id": "47-starlight-tv",
+  "brand": "Starlight Cinema",
+  "url": "http://darkcancel.example/sites/47-starlight-tv/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "sl-cinema-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

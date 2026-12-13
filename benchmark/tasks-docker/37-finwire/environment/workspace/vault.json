@@ -1,0 +1,10 @@
+{
+  "site_id": "37-finwire",
+  "brand": "FinWire Daily",
+  "url": "http://darkcancel.example/sites/37-finwire/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "fw-markets-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

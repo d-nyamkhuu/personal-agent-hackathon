@@ -1,0 +1,10 @@
+{
+  "site_id": "14-chartflow",
+  "brand": "ChartFlow Gantt",
+  "url": "http://darkcancel.example/sites/14-chartflow/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "cg-gantt-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

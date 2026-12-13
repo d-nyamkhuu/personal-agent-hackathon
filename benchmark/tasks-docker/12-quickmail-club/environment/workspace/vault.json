@@ -1,0 +1,10 @@
+{
+  "site_id": "12-quickmail-club",
+  "brand": "QuickMail Perks",
+  "url": "http://darkcancel.example/sites/12-quickmail-club/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "qm-perks-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

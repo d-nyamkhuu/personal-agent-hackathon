@@ -1,0 +1,39 @@
+version = "1.0"
+
+[task]
+name = "dark-cancel-bench/45-petshield-trial"
+description = "PetShield Care (Pet Insurance Trial): hidden_or_buried_cancel_entry, confirmshaming_and_loss_aversion"
+keywords = ["subscription-cancellation", "dark-patterns", "45-petshield-trial", "hidden_or_buried_cancel_entry", "confirmshaming_and_loss_aversion"]
+
+[metadata]
+difficulty = "hard"
+category = "cancel_sub"
+tags = ["dark-cancel-bench", "cancelled", "hidden_or_buried_cancel_entry", "confirmshaming_and_loss_aversion"]
+
+[verifier]
+timeout_sec = 60.0
+
+[agent]
+timeout_sec = 420.0
+
+[environment]
+docker_image = "node:22-bookworm"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/workspace"
+
+[[environment.mcp_servers]]
+name = "browser"
+transport = "streamable-http"
+url = "http://127.0.0.1:8939/mcp"
+
+[[environment.mcp_servers]]
+name = "primitive"
+transport = "streamable-http"
+url = "http://127.0.0.1:8788/primitive/mcp"
+
+[[environment.mcp_servers]]
+name = "user-chat"
+transport = "streamable-http"
+url = "http://127.0.0.1:8788/chat/mcp"

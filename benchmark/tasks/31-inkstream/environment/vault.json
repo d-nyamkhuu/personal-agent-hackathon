@@ -1,0 +1,10 @@
+{
+  "site_id": "31-inkstream",
+  "brand": "InkStream Printers",
+  "url": "http://127.0.0.1:8788/sites/31-inkstream/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "is-printer-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

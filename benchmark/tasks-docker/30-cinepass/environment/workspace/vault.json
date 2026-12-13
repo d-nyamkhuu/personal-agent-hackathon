@@ -1,0 +1,10 @@
+{
+  "site_id": "30-cinepass",
+  "brand": "CinePass TV",
+  "url": "http://darkcancel.example/sites/30-cinepass/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "cp2-cinema-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

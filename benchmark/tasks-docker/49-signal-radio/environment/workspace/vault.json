@@ -1,0 +1,10 @@
+{
+  "site_id": "49-signal-radio",
+  "brand": "SignalXM Radio",
+  "url": "http://darkcancel.example/sites/49-signal-radio/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "sr-radio-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

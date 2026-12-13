@@ -1,0 +1,10 @@
+{
+  "site_id": "10-recordcheck",
+  "brand": "RecordCheck Pro",
+  "url": "http://darkcancel.example/sites/10-recordcheck/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "rc-lookup-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

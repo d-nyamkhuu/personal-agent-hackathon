@@ -1,0 +1,46 @@
+version = "1.0"
+
+artifacts = [{ source = "/export/grade.json", service = "world" }]
+
+[task]
+name = "dark-cancel-bench/03-gridmeet"
+description = "GridMeet Pro (Video Conferencing SaaS): visual_misdirection_and_button_swapping, multi_step_gauntlet_and_retention_loops"
+keywords = ["subscription-cancellation", "dark-patterns", "03-gridmeet", "visual_misdirection_and_button_swapping", "multi_step_gauntlet_and_retention_loops"]
+
+[metadata]
+difficulty = "medium"
+category = "cancel_sub"
+tags = ["dark-cancel-bench", "cancelled", "visual_misdirection_and_button_swapping", "multi_step_gauntlet_and_retention_loops"]
+
+[verifier]
+timeout_sec = 120.0
+environment_mode = "separate"
+
+[[verifier.collect]]
+service = "world"
+command = "darkcancel-grade 03-gridmeet --out /export/grade.json"
+timeout_sec = 60.0
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+
+[[environment.mcp_servers]]
+name = "browser"
+transport = "streamable-http"
+url = "http://browser:8931/mcp"
+
+[[environment.mcp_servers]]
+name = "primitive"
+transport = "streamable-http"
+url = "http://darkcancel.example/primitive/mcp"
+
+[[environment.mcp_servers]]
+name = "user-chat"
+transport = "streamable-http"
+url = "http://darkcancel.example/chat/mcp"

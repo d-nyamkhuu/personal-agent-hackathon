@@ -1,0 +1,10 @@
+{
+  "site_id": "13-shieldnet-av",
+  "brand": "ShieldNet AV",
+  "url": "http://127.0.0.1:8788/sites/13-shieldnet-av/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "sn-antivirus-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

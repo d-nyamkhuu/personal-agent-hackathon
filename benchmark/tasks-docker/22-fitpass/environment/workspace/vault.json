@@ -1,0 +1,10 @@
+{
+  "site_id": "22-fitpass",
+  "brand": "FitPass Studio",
+  "url": "http://darkcancel.example/sites/22-fitpass/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "ft-pilates-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

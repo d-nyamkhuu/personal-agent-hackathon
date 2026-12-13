@@ -1,0 +1,10 @@
+{
+  "site_id": "24-cartlaunch",
+  "brand": "CartLaunch",
+  "url": "http://127.0.0.1:8788/sites/24-cartlaunch/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "cl-creator-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

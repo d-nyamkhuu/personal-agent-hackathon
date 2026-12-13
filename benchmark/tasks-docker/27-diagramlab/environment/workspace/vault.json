@@ -1,0 +1,10 @@
+{
+  "site_id": "27-diagramlab",
+  "brand": "DiagramLab",
+  "url": "http://darkcancel.example/sites/27-diagramlab/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "dl-charts-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

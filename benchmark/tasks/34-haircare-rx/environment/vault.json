@@ -1,0 +1,10 @@
+{
+  "site_id": "34-haircare-rx",
+  "brand": "FollicleRx",
+  "url": "http://127.0.0.1:8788/sites/34-haircare-rx/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "frx-clinic-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

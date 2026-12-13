@@ -1,0 +1,10 @@
+{
+  "site_id": "18-glowbox",
+  "brand": "GlowBox Beauty",
+  "url": "http://darkcancel.example/sites/18-glowbox/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "gb-glam-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

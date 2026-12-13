@@ -1,0 +1,10 @@
+{
+  "site_id": "05-careergrid",
+  "brand": "CareerGrid Premium",
+  "url": "http://127.0.0.1:8788/sites/05-careergrid/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "kr-career-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

@@ -1,0 +1,10 @@
+{
+  "site_id": "02-streamvault",
+  "brand": "StreamVault+",
+  "url": "http://darkcancel.example/sites/02-streamvault/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "sv-cinema-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

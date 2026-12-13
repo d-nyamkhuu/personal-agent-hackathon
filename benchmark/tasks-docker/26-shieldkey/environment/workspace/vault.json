@@ -1,0 +1,10 @@
+{
+  "site_id": "26-shieldkey",
+  "brand": "ShieldKey Gaming",
+  "url": "http://darkcancel.example/sites/26-shieldkey/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "sk-shield-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

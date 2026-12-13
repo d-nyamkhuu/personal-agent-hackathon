@@ -1,0 +1,10 @@
+{
+  "site_id": "32-safeguard-home",
+  "brand": "SafeGuard Home",
+  "url": "http://darkcancel.example/sites/32-safeguard-home/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "sg-alarm-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}

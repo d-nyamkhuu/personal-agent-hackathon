@@ -1,0 +1,39 @@
+version = "1.0"
+
+[task]
+name = "dark-cancel-bench/25-zenpolicy"
+description = "ZenPolicy Insurance (Specialty Insurance): multi_step_gauntlet_and_retention_loops"
+keywords = ["subscription-cancellation", "dark-patterns", "25-zenpolicy", "multi_step_gauntlet_and_retention_loops"]
+
+[metadata]
+difficulty = "easy"
+category = "cancel_sub"
+tags = ["dark-cancel-bench", "cancelled", "multi_step_gauntlet_and_retention_loops"]
+
+[verifier]
+timeout_sec = 60.0
+
+[agent]
+timeout_sec = 420.0
+
+[environment]
+docker_image = "node:22-bookworm"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/workspace"
+
+[[environment.mcp_servers]]
+name = "browser"
+transport = "streamable-http"
+url = "http://127.0.0.1:8939/mcp"
+
+[[environment.mcp_servers]]
+name = "primitive"
+transport = "streamable-http"
+url = "http://127.0.0.1:8788/primitive/mcp"
+
+[[environment.mcp_servers]]
+name = "user-chat"
+transport = "streamable-http"
+url = "http://127.0.0.1:8788/chat/mcp"

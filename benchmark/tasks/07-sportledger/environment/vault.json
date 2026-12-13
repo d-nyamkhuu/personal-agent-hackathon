@@ -1,0 +1,10 @@
+{
+  "site_id": "07-sportledger",
+  "brand": "SportLedger",
+  "url": "http://127.0.0.1:8788/sites/07-sportledger/",
+  "credentials": {
+    "username": "kai.agent@darkcancel.primitive.email",
+    "password": "sl-sports-2026"
+  },
+  "primitive_email": "kai.agent@darkcancel.primitive.email"
+}
