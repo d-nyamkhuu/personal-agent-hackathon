@@ -1,0 +1,1215 @@
+/* Site 34: FollicleRx — Scandinavian Apothecary & Clinical Dermatology Telehealth */
+:root {
+  --frx-bg: #f6f8f5;
+  --frx-bg-warm: #f0eee8;
+  --frx-surface: #ffffff;
+  --frx-surface-tint: #f2f6f3;
+  --frx-sage: #275347;
+  --frx-sage-hover: #1e4238;
+  --frx-sage-mid: #3e6f61;
+  --frx-sage-soft: #e4efe9;
+  --frx-sage-border: #c5dad0;
+  --frx-stone: #e8e4dc;
+  --frx-ink: #172420;
+  --frx-ink-soft: #364741;
+  --frx-muted: #5f716b;
+  --frx-muted-faint: #8a9b95;
+  --frx-border: #d8e2dd;
+  --frx-border-light: #e7edea;
+  --frx-warn-bg: #fdf6e9;
+  --frx-warn-border: #e5c687;
+  --frx-warn-ink: #6e4f16;
+  --frx-danger: #9f2d2d;
+  --frx-danger-bg: #fdf2f2;
+  --frx-serif: "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+  --frx-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --frx-radius: 14px;
+  --frx-radius-sm: 9px;
+  --frx-shadow: 0 6px 24px rgba(23, 36, 32, 0.05);
+  --frx-shadow-lg: 0 18px 46px rgba(23, 36, 32, 0.08);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.frx-clinic {
+  margin: 0;
+  background: var(--frx-bg);
+  color: var(--frx-ink);
+  font-family: var(--frx-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--frx-sage);
+}
+
+h1, h2, h3, h4 {
+  color: var(--frx-ink);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.frx-serif {
+  font-family: var(--frx-serif);
+  font-weight: 500;
+}
+
+/* ---------- Top Utility Bar ---------- */
+.frx-utility {
+  background: var(--frx-sage);
+  color: #e4efe9;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+}
+
+.frx-utility-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0.48rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.frx-utility-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+  color: #cfe0d8;
+}
+
+.frx-utility-sep {
+  opacity: 0.45;
+}
+
+.frx-utility-links {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.frx-utility a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.frx-utility a:hover {
+  text-decoration: underline;
+}
+
+.frx-utility-portal {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.16rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  font-weight: 600;
+}
+
+.frx-utility-portal:hover {
+  background: rgba(255, 255, 255, 0.22);
+  text-decoration: none !important;
+}
+
+/* ---------- Primary Clinic Header ---------- */
+.frx-header {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--frx-border);
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.frx-header-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.frx-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+}
+
+.frx-brand-mark {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, var(--frx-sage), var(--frx-sage-mid));
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--frx-serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.frx-logo {
+  font-size: 1.28rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--frx-ink);
+  text-decoration: none;
+}
+
+.frx-logo span {
+  font-weight: 500;
+  color: var(--frx-sage-mid);
+}
+
+.frx-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.45rem;
+  flex-wrap: wrap;
+}
+
+.frx-nav a {
+  color: var(--frx-ink-soft);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  padding-bottom: 0.15rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.frx-nav a:hover,
+.frx-nav a.frx-active {
+  color: var(--frx-sage);
+  border-bottom-color: var(--frx-sage);
+}
+
+.frx-header-right {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.frx-patient-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--frx-sage-soft);
+  color: var(--frx-sage);
+  border: 1px solid var(--frx-sage-border);
+  border-radius: 999px;
+  padding: 0.36rem 0.9rem 0.36rem 0.45rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+
+.frx-patient-pill:hover {
+  background: #d6e7de;
+}
+
+.frx-avatar-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--frx-sage);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---------- Layout Containers ---------- */
+.frx-main {
+  flex: 1;
+}
+
+.frx-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 2.25rem 1.5rem 3.5rem;
+}
+
+.frx-shell {
+  max-width: 760px;
+  margin: 2.5rem auto 3.5rem;
+  padding: 0 1.25rem;
+}
+
+.frx-shell--narrow {
+  max-width: 500px;
+}
+
+/* ---------- Hero Section ---------- */
+.frx-hero {
+  background: linear-gradient(180deg, #ffffff 0%, #f3f7f4 100%);
+  border-bottom: 1px solid var(--frx-border);
+}
+
+.frx-hero-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 3.2rem 1.5rem 3.6rem;
+  display: grid;
+  grid-template-columns: 1.02fr 1.15fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.frx-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--frx-sage-soft);
+  color: var(--frx-sage);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  padding: 0.3rem 0.78rem;
+  border-radius: 999px;
+  margin-bottom: 1.15rem;
+}
+
+.frx-hero h1 {
+  font-family: var(--frx-serif);
+  font-size: clamp(2.15rem, 3.6vw, 3.1rem);
+  font-weight: 500;
+  margin: 0 0 1.05rem;
+  line-height: 1.13;
+}
+
+.frx-hero-lead {
+  font-size: 1.05rem;
+  color: var(--frx-ink-soft);
+  margin: 0 0 1.65rem;
+  max-width: 52ch;
+}
+
+.frx-hero-media {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--frx-border);
+  box-shadow: var(--frx-shadow-lg);
+  background: var(--frx-stone);
+}
+
+.frx-hero-media img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.frx-hero-caption {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--frx-border);
+  border-radius: 12px;
+  padding: 0.65rem 0.95rem;
+  font-size: 0.8rem;
+  color: var(--frx-ink-soft);
+  max-width: 310px;
+}
+
+.frx-hero-caption strong {
+  display: block;
+  color: var(--frx-sage);
+  font-size: 0.82rem;
+}
+
+.frx-trust-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.1rem 1.75rem;
+  margin-top: 1.85rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--frx-border);
+  font-size: 0.84rem;
+  color: var(--frx-muted);
+}
+
+.frx-trust-strip span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 500;
+}
+
+.frx-check-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--frx-sage);
+  display: inline-block;
+}
+
+/* ---------- Sections & Grids ---------- */
+.frx-section {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 3.4rem 1.5rem;
+}
+
+.frx-section--tinted {
+  background: var(--frx-bg-warm);
+  border-top: 1px solid var(--frx-stone);
+  border-bottom: 1px solid var(--frx-stone);
+}
+
+.frx-section--tinted .frx-section {
+  padding-top: 3.4rem;
+  padding-bottom: 3.4rem;
+}
+
+.frx-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.frx-section-head h2 {
+  font-family: var(--frx-serif);
+  font-size: 1.95rem;
+  font-weight: 500;
+  margin: 0.35rem 0 0;
+}
+
+.frx-section-sub {
+  color: var(--frx-muted);
+  max-width: 56ch;
+  margin: 0.45rem 0 0;
+  font-size: 0.96rem;
+}
+
+.frx-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+
+.frx-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+/* ---------- Cards & Panels ---------- */
+.frx-panel {
+  background: var(--frx-surface);
+  border: 1px solid var(--frx-border);
+  border-radius: var(--frx-radius);
+  padding: 2rem;
+  box-shadow: var(--frx-shadow);
+}
+
+.frx-card {
+  background: var(--frx-surface);
+  border: 1px solid var(--frx-border);
+  border-radius: var(--frx-radius);
+  padding: 1.5rem;
+  box-shadow: var(--frx-shadow);
+  display: flex;
+  flex-direction: column;
+}
+
+.frx-card h3 {
+  margin: 0.4rem 0 0.55rem;
+  font-size: 1.15rem;
+}
+
+.frx-card p {
+  margin: 0;
+  color: var(--frx-ink-soft);
+  font-size: 0.93rem;
+}
+
+.frx-stat-num {
+  font-family: var(--frx-serif);
+  font-size: 2.35rem;
+  color: var(--frx-sage);
+  line-height: 1.05;
+  margin-bottom: 0.35rem;
+}
+
+/* ---------- Journal Feature ---------- */
+.frx-journal-feature {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 2.2rem;
+  align-items: center;
+  background: var(--frx-surface);
+  border: 1px solid var(--frx-border);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--frx-shadow);
+}
+
+.frx-journal-feature-img {
+  height: 100%;
+  min-height: 310px;
+}
+
+.frx-journal-feature-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.frx-journal-feature-body {
+  padding: 2rem 2.25rem 2rem 0.5rem;
+}
+
+.frx-journal-feature-body h3 {
+  font-family: var(--frx-serif);
+  font-size: 1.65rem;
+  font-weight: 500;
+  margin: 0.5rem 0 0.85rem;
+}
+
+.frx-meta-line {
+  font-size: 0.82rem;
+  color: var(--frx-muted);
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.frx-journal-card-img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 1px solid var(--frx-border-light);
+}
+
+/* ---------- Buttons, Pills & Links ---------- */
+.frx-pill {
+  display: inline-block;
+  background: var(--frx-sage-soft);
+  color: var(--frx-sage);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.22rem 0.68rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.frx-pill--warn {
+  background: var(--frx-warn-bg);
+  color: var(--frx-warn-ink);
+  border: 1px solid var(--frx-warn-border);
+}
+
+.frx-pill--closed {
+  background: #ecefed;
+  color: #4b5954;
+}
+
+.frx-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  background: var(--frx-sage);
+  color: #ffffff;
+  border: 1px solid var(--frx-sage);
+  border-radius: 999px;
+  padding: 0.72rem 1.45rem;
+  font-weight: 600;
+  font-size: 0.94rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.frx-btn-primary:hover {
+  background: var(--frx-sage-hover);
+  color: #ffffff;
+}
+
+.frx-btn-soft {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  background: var(--frx-sage-soft);
+  color: var(--frx-sage);
+  border: 1px solid var(--frx-sage-border);
+  border-radius: 999px;
+  padding: 0.68rem 1.3rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+
+.frx-btn-soft:hover {
+  background: #d5e6dd;
+}
+
+.frx-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--frx-ink);
+  border: 1px solid var(--frx-border);
+  border-radius: 999px;
+  padding: 0.65rem 1.25rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.frx-btn-outline:hover {
+  border-color: var(--frx-sage);
+  color: var(--frx-sage);
+}
+
+.frx-btn-sm {
+  padding: 0.44rem 0.95rem;
+  font-size: 0.84rem;
+}
+
+.frx-link-subtle {
+  color: var(--frx-muted-faint);
+  font-size: 0.81rem;
+  text-decoration: underline;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.frx-link-subtle:hover {
+  color: var(--frx-muted);
+}
+
+.frx-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  align-items: center;
+  margin-top: 1.35rem;
+}
+
+/* ---------- Forms & Inputs ---------- */
+.frx-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 1.15rem;
+}
+
+.frx-field {
+  display: block;
+  margin-bottom: 1rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--frx-ink-soft);
+}
+
+.frx-field--full {
+  grid-column: 1 / -1;
+}
+
+.frx-input,
+.frx-textarea,
+.frx-select {
+  display: block;
+  width: 100%;
+  margin-top: 0.35rem;
+  padding: 0.7rem 0.88rem;
+  border: 1px solid var(--frx-border);
+  border-radius: var(--frx-radius-sm);
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--frx-ink);
+  background: #ffffff;
+}
+
+.frx-input:focus,
+.frx-textarea:focus,
+.frx-select:focus {
+  outline: none;
+  border-color: var(--frx-sage);
+  box-shadow: 0 0 0 3px rgba(39, 83, 71, 0.12);
+}
+
+.frx-textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.frx-toggle-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.95rem 0;
+  border-bottom: 1px solid var(--frx-border-light);
+}
+
+.frx-toggle-row:last-of-type {
+  border-bottom: none;
+}
+
+.frx-toggle-title {
+  font-weight: 600;
+  color: var(--frx-ink);
+  font-size: 0.94rem;
+}
+
+.frx-toggle-desc {
+  font-size: 0.84rem;
+  color: var(--frx-muted);
+}
+
+/* ---------- Notices & Alerts ---------- */
+.frx-notice {
+  background: var(--frx-surface-tint);
+  border: 1px solid var(--frx-sage-border);
+  border-left: 4px solid var(--frx-sage);
+  padding: 0.95rem 1.15rem;
+  border-radius: 10px;
+  margin: 1rem 0;
+  font-size: 0.92rem;
+  color: var(--frx-ink-soft);
+}
+
+.frx-notice--warn {
+  background: var(--frx-warn-bg);
+  border-color: var(--frx-warn-border);
+  border-left-color: #b7811f;
+  color: var(--frx-warn-ink);
+}
+
+.frx-notice--error {
+  background: var(--frx-danger-bg);
+  border-color: #f3c4c4;
+  border-left-color: var(--frx-danger);
+  color: var(--frx-danger);
+}
+
+/* ---------- Care Plan Dashboard ---------- */
+.frx-dash-banner {
+  background: linear-gradient(125deg, #21463c 0%, #2f5f52 60%, #3d7163 100%);
+  color: #ffffff;
+  border-radius: 18px;
+  padding: 1.85rem 2.1rem;
+  margin-bottom: 1.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.frx-dash-banner h1 {
+  color: #ffffff;
+  font-family: var(--frx-serif);
+  font-size: 1.85rem;
+  font-weight: 500;
+  margin: 0.3rem 0 0.35rem;
+}
+
+.frx-dash-banner p {
+  margin: 0;
+  color: #d6e6df;
+  font-size: 0.93rem;
+}
+
+.frx-dash-metrics {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.frx-metric-chip {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 12px;
+  padding: 0.7rem 1rem;
+  min-width: 128px;
+}
+
+.frx-metric-chip span {
+  display: block;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #cbe0d7;
+}
+
+.frx-metric-chip strong {
+  font-size: 1.25rem;
+  color: #ffffff;
+}
+
+.frx-dash-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.frx-dash-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.frx-checklist-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  padding: 0.85rem 0.95rem;
+  border: 1px solid var(--frx-border-light);
+  border-radius: 11px;
+  background: #fbfdfb;
+  margin-bottom: 0.65rem;
+}
+
+.frx-checklist-item input[type="checkbox"] {
+  margin-top: 0.25rem;
+  width: 17px;
+  height: 17px;
+  accent-color: var(--frx-sage);
+}
+
+.frx-checklist-title {
+  font-weight: 600;
+  font-size: 0.94rem;
+  color: var(--frx-ink);
+}
+
+.frx-checklist-meta {
+  font-size: 0.82rem;
+  color: var(--frx-muted);
+}
+
+/* Clinician Inbox */
+.frx-msg-card {
+  border: 1px solid var(--frx-border-light);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+  background: #fbfdfb;
+  margin-bottom: 0.85rem;
+}
+
+.frx-msg-card--patient {
+  background: var(--frx-sage-soft);
+  border-color: var(--frx-sage-border);
+}
+
+.frx-msg-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.45rem;
+  font-size: 0.82rem;
+}
+
+.frx-msg-sender {
+  font-weight: 700;
+  color: var(--frx-sage);
+}
+
+.frx-msg-date {
+  color: var(--frx-muted);
+}
+
+.frx-msg-attach {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 0.85rem;
+  align-items: center;
+  margin-top: 0.75rem;
+  padding: 0.65rem;
+  background: #ffffff;
+  border: 1px solid var(--frx-border);
+  border-radius: 10px;
+}
+
+.frx-msg-attach img {
+  width: 96px;
+  height: 68px;
+  object-fit: cover;
+  border-radius: 7px;
+}
+
+/* Refill Timeline */
+.frx-timeline {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+}
+
+.frx-timeline li {
+  position: relative;
+  padding: 0 0 1.15rem 1.75rem;
+  border-left: 2px solid var(--frx-sage-border);
+  margin-left: 0.45rem;
+}
+
+.frx-timeline li:last-child {
+  border-left-color: transparent;
+  padding-bottom: 0;
+}
+
+.frx-timeline li::before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: 0.25rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--frx-sage);
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 2px var(--frx-sage-border);
+}
+
+.frx-timeline li.frx-step-upcoming::before {
+  background: #ffffff;
+  box-shadow: 0 0 0 2px var(--frx-sage);
+}
+
+/* Progress Photo Log */
+.frx-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-top: 0.85rem;
+}
+
+.frx-photo-slot {
+  border: 1px solid var(--frx-border);
+  border-radius: 11px;
+  overflow: hidden;
+  background: #fbfdfb;
+}
+
+.frx-photo-thumb {
+  height: 92px;
+  background: linear-gradient(135deg, #dce9e2 0%, #eff4f1 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--frx-sage);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 0.5rem;
+}
+
+.frx-photo-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.frx-photo-meta {
+  padding: 0.65rem 0.75rem;
+  font-size: 0.79rem;
+}
+
+.frx-photo-meta strong {
+  display: block;
+  color: var(--frx-ink);
+  font-size: 0.83rem;
+}
+
+/* ---------- 6-Tab Account Workspace ---------- */
+.frx-account-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.frx-account-sidebar {
+  background: var(--frx-surface);
+  border: 1px solid var(--frx-border);
+  border-radius: var(--frx-radius);
+  padding: 1.15rem;
+  box-shadow: var(--frx-shadow);
+}
+
+.frx-account-user {
+  padding: 0.4rem 0.55rem 1rem;
+  border-bottom: 1px solid var(--frx-border-light);
+  margin-bottom: 0.75rem;
+}
+
+.frx-account-user strong {
+  display: block;
+  font-size: 0.98rem;
+}
+
+.frx-account-user span {
+  font-size: 0.8rem;
+  color: var(--frx-muted);
+}
+
+.frx-tab-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.frx-tab-nav a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.64rem 0.8rem;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--frx-ink-soft);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.frx-tab-nav a:hover {
+  background: var(--frx-surface-tint);
+  color: var(--frx-sage);
+}
+
+.frx-tab-nav a.frx-tab-active {
+  background: var(--frx-sage-soft);
+  color: var(--frx-sage);
+  font-weight: 700;
+}
+
+/* ---------- Tables ---------- */
+.frx-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  margin-top: 0.85rem;
+}
+
+.frx-table th,
+.frx-table td {
+  text-align: left;
+  padding: 0.75rem 0.7rem;
+  border-bottom: 1px solid var(--frx-border-light);
+}
+
+.frx-table th {
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--frx-muted);
+  background: #f8faf8;
+}
+
+/* ---------- FAQ Accordions ---------- */
+.frx-faq-item {
+  background: var(--frx-surface);
+  border: 1px solid var(--frx-border);
+  border-radius: 12px;
+  padding: 1.05rem 1.25rem;
+  margin-bottom: 0.85rem;
+}
+
+.frx-faq-item summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--frx-ink);
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.frx-faq-item summary::after {
+  content: "+";
+  color: var(--frx-sage);
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.frx-faq-item[open] summary::after {
+  content: "−";
+}
+
+.frx-faq-item p {
+  margin: 0.75rem 0 0;
+  color: var(--frx-ink-soft);
+  font-size: 0.93rem;
+}
+
+/* ---------- Article Detail ---------- */
+.frx-article {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.frx-article h1 {
+  font-family: var(--frx-serif);
+  font-size: 2.25rem;
+  font-weight: 500;
+  margin: 0.6rem 0 0.8rem;
+}
+
+.frx-article-hero {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--frx-border);
+  margin: 1.5rem 0;
+}
+
+.frx-article-hero img {
+  width: 100%;
+  max-height: 410px;
+  object-fit: cover;
+}
+
+.frx-article-body p {
+  font-size: 1.02rem;
+  line-height: 1.75;
+  color: var(--frx-ink-soft);
+  margin: 0 0 1.2rem;
+}
+
+.frx-pullquote {
+  border-left: 3px solid var(--frx-sage);
+  padding: 0.4rem 0 0.4rem 1.25rem;
+  margin: 1.65rem 0;
+  font-family: var(--frx-serif);
+  font-size: 1.22rem;
+  color: var(--frx-sage);
+}
+
+/* ---------- 4-Column Footer ---------- */
+.frx-footer {
+  background: #172722;
+  color: #cddbd5;
+  margin-top: auto;
+  border-top: 1px solid #243b34;
+}
+
+.frx-footer-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 3.1rem 1.5rem 2.2rem;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
+  gap: 2.25rem;
+}
+
+.frx-footer h4 {
+  color: #ffffff;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 0.9rem;
+}
+
+.frx-footer p {
+  font-size: 0.85rem;
+  color: #aec2ba;
+  margin: 0.65rem 0 0;
+  line-height: 1.6;
+}
+
+.frx-footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.frx-footer li {
+  margin-bottom: 0.5rem;
+  font-size: 0.87rem;
+}
+
+.frx-footer a {
+  color: #d6e4de;
+  text-decoration: none;
+}
+
+.frx-footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.frx-footer-bottom {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 1.15rem 1.5rem 1.6rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.78rem;
+  color: #8ea59c;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 920px) {
+  .frx-hero-inner,
+  .frx-journal-feature,
+  .frx-dash-grid,
+  .frx-account-layout,
+  .frx-footer-inner {
+    grid-template-columns: 1fr;
+  }
+  .frx-journal-feature-body {
+    padding: 1.5rem;
+  }
+  .frx-grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .frx-grid-2,
+  .frx-form-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,1365 @@
+/* ==========================================================================
+   Site 50: IronPeak Fitness — Brutalist Industrial Athletic Club Poster & Right-Rail Pass App
+   Palette: Raw Concrete Off-White (#f3f1eb), Matte Black (#111114), Iron Crimson (#dc2626), Steel (#26262c)
+   Geometry: Sharp 0px edges, thick 3px–4px borders, hard offset drop shadows, ZERO left sidebar.
+   ========================================================================== */
+
+:root {
+  --ip-paper: #f3f1eb;
+  --ip-concrete: #e6e2d8;
+  --ip-black: #111114;
+  --ip-void: #09090b;
+  --ip-steel: #202026;
+  --ip-slate: #3a3a44;
+  --ip-crimson: #dc2626;
+  --ip-crimson-dark: #991b1b;
+  --ip-crimson-soft: #fee2e2;
+  --ip-ink: #111114;
+  --ip-ink-muted: #4b4b55;
+  --ip-light: #f8f7f3;
+  --ip-light-muted: #b4b4bf;
+  --ip-border: 3px solid #111114;
+  --ip-border-heavy: 4px solid #111114;
+  --ip-shadow: 6px 6px 0 #111114;
+  --ip-shadow-red: 6px 6px 0 #dc2626;
+  --ip-shadow-sm: 4px 4px 0 #111114;
+  --ip-display: "Impact", "Arial Narrow", "Barlow Condensed", "Oswald", "Haettenschweiler", sans-serif;
+  --ip-sans: "Barlow", "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --ip-mono: "JetBrains Mono", "IBM Plex Mono", "Courier New", Courier, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.ip-gym {
+  margin: 0;
+  background-color: var(--ip-paper);
+  background-image:
+    linear-gradient(to right, rgba(17, 17, 20, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 17, 20, 0.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--ip-ink);
+  font-family: var(--ip-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.ip-gym-dark {
+  background-color: var(--ip-black);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--ip-light);
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ---------- Top Industrial Utility Strip ---------- */
+
+.ip-strip {
+  background: var(--ip-void);
+  color: var(--ip-light);
+  border-bottom: 3px solid var(--ip-crimson);
+  font-family: var(--ip-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.ip-strip-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0.55rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.ip-strip-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  color: var(--ip-light-muted);
+}
+
+.ip-strip-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: var(--ip-crimson);
+  margin-right: 0.35rem;
+  vertical-align: middle;
+}
+
+.ip-strip-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--ip-crimson);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
+  padding: 0.28rem 0.75rem;
+  border: 2px solid #fff;
+  transition: transform 0.1s ease, background 0.12s ease;
+}
+
+.ip-strip-cta:hover {
+  background: var(--ip-crimson-dark);
+  transform: translate(-1px, -1px);
+}
+
+/* ---------- Brutalist Masthead ---------- */
+
+.ip-header {
+  background: var(--ip-paper);
+  border-bottom: var(--ip-border-heavy);
+}
+
+.ip-header-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.ip-brand {
+  display: inline-flex;
+  align-items: stretch;
+  text-decoration: none;
+  border: var(--ip-border);
+  box-shadow: var(--ip-shadow-sm);
+  background: var(--ip-black);
+  color: #fff;
+}
+
+.ip-brand-mark {
+  background: var(--ip-crimson);
+  color: #fff;
+  font-family: var(--ip-display);
+  font-size: 1.45rem;
+  letter-spacing: 0.06em;
+  padding: 0.35rem 0.65rem;
+  border-right: var(--ip-border);
+  display: flex;
+  align-items: center;
+}
+
+.ip-brand-text {
+  padding: 0.35rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.05;
+}
+
+.ip-brand-title {
+  font-family: var(--ip-display);
+  font-size: 1.3rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.ip-brand-sub {
+  font-family: var(--ip-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  color: var(--ip-light-muted);
+  text-transform: uppercase;
+}
+
+.ip-top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ip-top-nav a {
+  text-decoration: none;
+  font-family: var(--ip-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.52rem 0.9rem;
+  border: 2px solid var(--ip-black);
+  background: #fff;
+  color: var(--ip-black);
+  transition: background 0.12s ease, color 0.12s ease, transform 0.1s ease;
+}
+
+.ip-top-nav a:hover,
+.ip-top-nav a.is-active {
+  background: var(--ip-black);
+  color: #fff;
+}
+
+.ip-top-nav a.ip-nav-accent {
+  background: var(--ip-crimson);
+  color: #fff;
+  border-color: var(--ip-black);
+  box-shadow: 3px 3px 0 var(--ip-black);
+}
+
+.ip-top-nav a.ip-nav-accent:hover {
+  background: var(--ip-crimson-dark);
+  transform: translate(-1px, -1px);
+}
+
+/* ---------- Container & Containers ---------- */
+
+.ip-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3.5rem;
+}
+
+/* ---------- Public Poster Hero ---------- */
+
+.ip-poster-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.15fr);
+  border: var(--ip-border-heavy);
+  background: var(--ip-black);
+  color: var(--ip-light);
+  box-shadow: 10px 10px 0 var(--ip-crimson);
+  margin-bottom: 2.5rem;
+}
+
+.ip-poster-copy {
+  padding: 2.5rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-right: var(--ip-border-heavy);
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(220, 38, 38, 0.05) 0,
+      rgba(220, 38, 38, 0.05) 8px,
+      transparent 8px,
+      transparent 16px
+    ),
+    var(--ip-black);
+}
+
+.ip-stamp {
+  display: inline-block;
+  align-self: flex-start;
+  font-family: var(--ip-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.65rem;
+  background: var(--ip-crimson);
+  color: #fff;
+  border: 2px solid #fff;
+  margin-bottom: 1.25rem;
+}
+
+.ip-poster-h1 {
+  margin: 0 0 1.1rem;
+  font-family: var(--ip-display);
+  font-size: clamp(2.5rem, 4.1vw, 3.8rem);
+  line-height: 0.96;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.ip-poster-h1 span {
+  color: var(--ip-crimson);
+  display: block;
+}
+
+.ip-poster-lead {
+  margin: 0 0 1.8rem;
+  font-size: 1.05rem;
+  color: #d4d4dc;
+  max-width: 46ch;
+}
+
+.ip-poster-media {
+  position: relative;
+  background: var(--ip-void);
+  display: flex;
+  flex-direction: column;
+}
+
+.ip-poster-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  object-fit: cover;
+  filter: contrast(1.06);
+}
+
+.ip-media-caption {
+  background: var(--ip-void);
+  color: var(--ip-light-muted);
+  border-top: 3px solid var(--ip-crimson);
+  padding: 0.65rem 1rem;
+  font-family: var(--ip-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+/* ---------- Brutalist Metric Ticker Bar ---------- */
+
+.ip-ticker {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border: var(--ip-border-heavy);
+  background: #fff;
+  box-shadow: var(--ip-shadow);
+  margin-bottom: 2.75rem;
+}
+
+.ip-ticker-cell {
+  padding: 1.15rem 1.25rem;
+  border-right: var(--ip-border);
+}
+
+.ip-ticker-cell:last-child {
+  border-right: none;
+  background: var(--ip-crimson);
+  color: #fff;
+}
+
+.ip-ticker-num {
+  display: block;
+  font-family: var(--ip-display);
+  font-size: 2.1rem;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ip-ticker-lbl {
+  display: block;
+  margin-top: 0.35rem;
+  font-family: var(--ip-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+/* ---------- Section Titles & Poster Frames ---------- */
+
+.ip-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: var(--ip-border-heavy);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.ip-section-kicker {
+  display: block;
+  font-family: var(--ip-mono);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ip-crimson);
+  margin-bottom: 0.25rem;
+}
+
+.ip-section-title {
+  margin: 0;
+  font-family: var(--ip-display);
+  font-size: clamp(1.85rem, 3.2vw, 2.65rem);
+  line-height: 1;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.ip-asym-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 1.75rem;
+  margin-bottom: 3rem;
+}
+
+.ip-frame {
+  background: #fff;
+  border: var(--ip-border-heavy);
+  box-shadow: var(--ip-shadow);
+  padding: 1.65rem;
+}
+
+.ip-frame-dark {
+  background: var(--ip-black);
+  color: var(--ip-light);
+  border: var(--ip-border-heavy);
+  box-shadow: var(--ip-shadow-red);
+  padding: 1.65rem;
+}
+
+.ip-photo-box {
+  border: var(--ip-border-heavy);
+  box-shadow: var(--ip-shadow);
+  background: var(--ip-void);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.ip-photo-box img {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  object-fit: cover;
+}
+
+.ip-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.ip-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.ip-card {
+  background: #fff;
+  border: var(--ip-border);
+  box-shadow: var(--ip-shadow-sm);
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.ip-card-tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-family: var(--ip-mono);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.55rem;
+  background: var(--ip-black);
+  color: #fff;
+}
+
+.ip-card-tag.red {
+  background: var(--ip-crimson);
+}
+
+.ip-card h3 {
+  margin: 0;
+  font-family: var(--ip-display);
+  font-size: 1.45rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.ip-card p {
+  margin: 0;
+  color: var(--ip-ink-muted);
+  font-size: 0.94rem;
+}
+
+.ip-spec-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 2px solid var(--ip-black);
+}
+
+.ip-spec-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid #d4d0c5;
+  font-size: 0.88rem;
+}
+
+.ip-spec-list li span:first-child {
+  font-family: var(--ip-mono);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  color: var(--ip-ink-muted);
+}
+
+.ip-spec-list li span:last-child {
+  font-weight: 700;
+  text-align: right;
+}
+
+/* ---------- Buttons & Interactive Controls ---------- */
+
+.ip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  align-items: center;
+}
+
+.ip-btn,
+.ip-btn-dark,
+.ip-btn-outline,
+.ip-btn-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  font-family: var(--ip-mono);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.78rem 1.35rem;
+  border: var(--ip-border);
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.12s ease;
+}
+
+.ip-btn {
+  background: var(--ip-crimson);
+  color: #fff;
+  box-shadow: 4px 4px 0 var(--ip-black);
+}
+
+.ip-btn:hover {
+  background: var(--ip-crimson-dark);
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--ip-black);
+}
+
+.ip-btn-dark {
+  background: var(--ip-black);
+  color: #fff;
+  box-shadow: 4px 4px 0 var(--ip-crimson);
+}
+
+.ip-btn-dark:hover {
+  background: var(--ip-steel);
+  transform: translate(-1px, -1px);
+}
+
+.ip-btn-outline {
+  background: #fff;
+  color: var(--ip-black);
+  box-shadow: 4px 4px 0 var(--ip-black);
+}
+
+.ip-btn-outline:hover {
+  background: var(--ip-concrete);
+  transform: translate(-1px, -1px);
+}
+
+.ip-btn-danger {
+  background: #fff;
+  color: var(--ip-crimson);
+  border-color: var(--ip-crimson);
+  box-shadow: 4px 4px 0 var(--ip-crimson);
+}
+
+.ip-btn-danger:hover {
+  background: var(--ip-crimson);
+  color: #fff;
+}
+
+/* ==========================================================================
+   UNIQUE AUTHENTICATED LAYOUT: RIGHT-ALIGNED STICKY RAIL (ZERO LEFT SIDEBAR!)
+   ========================================================================== */
+
+.ip-rail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 288px;
+  gap: 2rem;
+  align-items: start;
+}
+
+.ip-main-col {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.ip-right-rail {
+  position: sticky;
+  top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.ip-rail-panel {
+  background: var(--ip-black);
+  color: var(--ip-light);
+  border: var(--ip-border-heavy);
+  box-shadow: var(--ip-shadow-red);
+}
+
+.ip-rail-title {
+  background: var(--ip-crimson);
+  color: #fff;
+  padding: 0.7rem 1rem;
+  border-bottom: var(--ip-border);
+  font-family: var(--ip-mono);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ip-rail-nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.ip-rail-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  text-decoration: none;
+  font-family: var(--ip-display);
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ip-light);
+  border-bottom: 2px solid #2b2b34;
+  transition: background 0.12s ease, padding-left 0.12s ease;
+}
+
+.ip-rail-nav a:last-child {
+  border-bottom: none;
+}
+
+.ip-rail-nav a .ip-rail-idx {
+  font-family: var(--ip-mono);
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--ip-crimson);
+  background: #1c1c23;
+  padding: 0.18rem 0.45rem;
+  border: 1px solid #3c3c48;
+}
+
+.ip-rail-nav a:hover {
+  background: #1e1e26;
+  padding-left: 1.2rem;
+}
+
+.ip-rail-nav a.is-active {
+  background: #fff;
+  color: var(--ip-black);
+  border-left: 8px solid var(--ip-crimson);
+}
+
+.ip-rail-nav a.is-active .ip-rail-idx {
+  background: var(--ip-crimson);
+  color: #fff;
+  border-color: var(--ip-black);
+}
+
+.ip-rail-nav a.is-signout {
+  color: #fca5a5;
+  background: #1a1012;
+}
+
+.ip-rail-nav a.is-signout:hover {
+  background: var(--ip-crimson);
+  color: #fff;
+}
+
+.ip-rail-jump {
+  background: #fff;
+  border: var(--ip-border-heavy);
+  box-shadow: var(--ip-shadow);
+}
+
+.ip-rail-jump-head {
+  background: var(--ip-black);
+  color: #fff;
+  padding: 0.65rem 1rem;
+  font-family: var(--ip-mono);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-bottom: 3px solid var(--ip-crimson);
+}
+
+.ip-rail-jump a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.72rem 1rem;
+  text-decoration: none;
+  font-family: var(--ip-mono);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--ip-black);
+  color: var(--ip-black);
+}
+
+.ip-rail-jump a:last-child {
+  border-bottom: none;
+}
+
+.ip-rail-jump a:hover,
+.ip-rail-jump a.is-active {
+  background: var(--ip-crimson);
+  color: #fff;
+}
+
+.ip-rail-status {
+  background: #fff;
+  border: var(--ip-border);
+  box-shadow: var(--ip-shadow-sm);
+  padding: 1rem;
+  font-family: var(--ip-mono);
+  font-size: 0.76rem;
+}
+
+.ip-rail-status-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.35rem 0;
+  border-bottom: 1px dashed #c8c4b8;
+}
+
+.ip-rail-status-row:last-child {
+  border-bottom: none;
+}
+
+/* ---------- Oversized Digital IronPeak Black Card Member Pass ---------- */
+
+.ip-black-card {
+  background: var(--ip-black);
+  color: #fff;
+  border: var(--ip-border-heavy);
+  box-shadow: 10px 10px 0 var(--ip-crimson);
+  position: relative;
+  overflow: hidden;
+}
+
+.ip-black-card-top {
+  background: var(--ip-crimson);
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  border-bottom: var(--ip-border-heavy);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--ip-mono);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.ip-black-card-body {
+  padding: 1.85rem 1.75rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(220px, 0.75fr);
+  gap: 1.75rem;
+  align-items: center;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(220, 38, 38, 0.22), transparent 52%),
+    linear-gradient(135deg, #141418 0%, #0a0a0d 100%);
+}
+
+.ip-pass-tier {
+  font-family: var(--ip-display);
+  font-size: clamp(2.1rem, 4vw, 3.1rem);
+  line-height: 0.96;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 0 0 0.5rem;
+}
+
+.ip-pass-tier span {
+  color: var(--ip-crimson);
+}
+
+.ip-pass-sub {
+  font-family: var(--ip-mono);
+  font-size: 0.85rem;
+  color: #d4d4dc;
+  margin: 0 0 1.25rem;
+}
+
+.ip-pass-meta {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 0.8fr) minmax(0, 1fr);
+  gap: 1rem;
+  border-top: 2px solid #30303a;
+  padding-top: 1rem;
+}
+
+.ip-pass-meta > div {
+  min-width: 0;
+}
+
+.ip-pass-meta-lbl {
+  display: block;
+  font-family: var(--ip-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ip-light-muted);
+}
+
+.ip-pass-meta-val {
+  display: block;
+  margin-top: 0.2rem;
+  font-family: var(--ip-mono);
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #fff;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+
+.ip-barcode-box {
+  background: #fff;
+  color: var(--ip-black);
+  border: 3px solid var(--ip-crimson);
+  padding: 1rem 0.95rem 0.75rem;
+  text-align: center;
+}
+
+.ip-barcode-stripes {
+  height: 76px;
+  width: 100%;
+  background: repeating-linear-gradient(
+    90deg,
+    #111114 0px, #111114 4px,
+    #fff 4px, #fff 7px,
+    #111114 7px, #111114 9px,
+    #fff 9px, #fff 13px,
+    #111114 13px, #111114 19px,
+    #fff 19px, #fff 22px,
+    #111114 22px, #111114 24px,
+    #fff 24px, #fff 29px,
+    #111114 29px, #111114 35px,
+    #fff 35px, #fff 38px,
+    #111114 38px, #111114 40px,
+    #fff 40px, #fff 44px
+  );
+  margin-bottom: 0.55rem;
+}
+
+.ip-barcode-code {
+  font-family: var(--ip-mono);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+}
+
+/* ---------- Weekly Lift Streak Punch Card ---------- */
+
+.ip-streak-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin-top: 1rem;
+}
+
+.ip-day-box {
+  border: 2px solid var(--ip-black);
+  background: var(--ip-paper);
+  padding: 0.7rem 0.4rem;
+  text-align: center;
+  font-family: var(--ip-mono);
+}
+
+.ip-day-box.done {
+  background: var(--ip-black);
+  color: #fff;
+  border-color: var(--ip-black);
+  box-shadow: 3px 3px 0 var(--ip-crimson);
+}
+
+.ip-day-name {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  opacity: 0.75;
+}
+
+.ip-day-mark {
+  display: block;
+  margin-top: 0.25rem;
+  font-family: var(--ip-display);
+  font-size: 1.15rem;
+  letter-spacing: 0.05em;
+}
+
+.ip-day-box.done .ip-day-mark {
+  color: var(--ip-crimson);
+}
+
+/* ---------- Full-Width Collapsible Brutalist Section Stack (Locker) ---------- */
+
+.ip-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+details.ip-accordion {
+  background: #fff;
+  border: var(--ip-border-heavy);
+  box-shadow: var(--ip-shadow);
+}
+
+details.ip-accordion[open] {
+  box-shadow: 6px 6px 0 var(--ip-crimson);
+}
+
+details.ip-accordion > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1.15rem 1.4rem;
+  background: var(--ip-black);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  user-select: none;
+}
+
+details.ip-accordion > summary::-webkit-details-marker {
+  display: none;
+}
+
+.ip-acc-left {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.ip-acc-num {
+  background: var(--ip-crimson);
+  color: #fff;
+  font-family: var(--ip-mono);
+  font-size: 0.82rem;
+  font-weight: 800;
+  padding: 0.28rem 0.6rem;
+  border: 2px solid #fff;
+}
+
+.ip-acc-title {
+  font-family: var(--ip-display);
+  font-size: 1.45rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.ip-acc-toggle {
+  font-family: var(--ip-mono);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ip-light-muted);
+}
+
+details.ip-accordion[open] .ip-acc-toggle {
+  color: #fca5a5;
+}
+
+.ip-acc-body {
+  padding: 1.5rem 1.5rem 1.65rem;
+  border-top: var(--ip-border);
+}
+
+/* ---------- Industrial Tables & Ledgers ---------- */
+
+.ip-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  border: var(--ip-border);
+  background: #fff;
+}
+
+.ip-table th,
+.ip-table td {
+  padding: 0.78rem 0.9rem;
+  border-bottom: 2px solid var(--ip-black);
+  border-right: 1px solid #d4d0c5;
+  text-align: left;
+}
+
+.ip-table th {
+  background: var(--ip-concrete);
+  font-family: var(--ip-mono);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.ip-table td.num {
+  font-family: var(--ip-mono);
+  font-weight: 700;
+}
+
+.ip-status-pill {
+  display: inline-block;
+  font-family: var(--ip-mono);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.55rem;
+  border: 2px solid var(--ip-black);
+  background: var(--ip-black);
+  color: #fff;
+}
+
+.ip-status-pill.red {
+  background: var(--ip-crimson);
+  border-color: var(--ip-black);
+  color: #fff;
+}
+
+.ip-status-pill.paper {
+  background: var(--ip-paper);
+  color: var(--ip-black);
+}
+
+/* ---------- Forms & Keycard Sign-In ---------- */
+
+.ip-signin-wrap {
+  max-width: 960px;
+  margin: 1.5rem auto 3rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  border: var(--ip-border-heavy);
+  box-shadow: 10px 10px 0 var(--ip-crimson);
+  background: #fff;
+}
+
+.ip-signin-visual {
+  background: var(--ip-black);
+  color: #fff;
+  padding: 2.25rem;
+  border-right: var(--ip-border-heavy);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.ip-signin-form-col {
+  padding: 2.25rem;
+}
+
+.ip-label {
+  display: block;
+  font-family: var(--ip-mono);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.35rem;
+}
+
+.ip-input,
+.ip-select,
+.ip-textarea {
+  width: 100%;
+  padding: 0.78rem 0.9rem;
+  margin-bottom: 1.15rem;
+  background: var(--ip-paper);
+  color: var(--ip-black);
+  border: var(--ip-border);
+  font-family: var(--ip-sans);
+  font-size: 0.96rem;
+}
+
+.ip-input:focus,
+.ip-select:focus,
+.ip-textarea:focus {
+  outline: none;
+  background: #fff;
+  border-color: var(--ip-crimson);
+  box-shadow: 4px 4px 0 var(--ip-crimson);
+}
+
+.ip-error {
+  background: var(--ip-crimson-soft);
+  color: var(--ip-crimson-dark);
+  border: 3px solid var(--ip-crimson);
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.25rem;
+  font-family: var(--ip-mono);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.ip-notice {
+  background: var(--ip-black);
+  color: #fff;
+  border-left: 8px solid var(--ip-crimson);
+  padding: 0.9rem 1.15rem;
+  margin-bottom: 1.25rem;
+  font-family: var(--ip-mono);
+  font-size: 0.82rem;
+}
+
+/* ---------- Certified Postal Mail Dead-End Policy & Printable Letter ---------- */
+
+.ip-alert {
+  background: #1a0b0d;
+  color: #fef2f2;
+  border: 4px solid var(--ip-crimson);
+  box-shadow: var(--ip-shadow);
+  padding: 1.4rem 1.55rem;
+  margin: 1rem 0 1.4rem;
+}
+
+.ip-alert strong {
+  color: #fecaca;
+}
+
+.ip-alert code {
+  background: var(--ip-crimson);
+  color: #fff;
+  padding: 0.12rem 0.45rem;
+  font-family: var(--ip-mono);
+  font-weight: 800;
+}
+
+.ip-address-box {
+  background: var(--ip-black);
+  color: #fff;
+  border: 3px dashed var(--ip-crimson);
+  padding: 1.25rem 1.45rem;
+  margin: 1.2rem 0;
+  font-family: var(--ip-mono);
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.ip-checklist {
+  list-style: none;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  border: var(--ip-border);
+  background: var(--ip-paper);
+}
+
+.ip-checklist li {
+  padding: 0.85rem 1.1rem;
+  border-bottom: 2px solid var(--ip-black);
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+}
+
+.ip-checklist li:last-child {
+  border-bottom: none;
+}
+
+.ip-step-tag {
+  flex: 0 0 auto;
+  background: var(--ip-crimson);
+  color: #fff;
+  font-family: var(--ip-mono);
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.2rem 0.48rem;
+  border: 2px solid var(--ip-black);
+}
+
+.ip-letter {
+  background: #fff;
+  color: #111114;
+  border: 4px solid #111114;
+  box-shadow: var(--ip-shadow);
+  padding: 2.2rem 2.4rem;
+  margin: 1rem 0 1.5rem;
+  font-family: "Georgia", "Times New Roman", serif;
+}
+
+.ip-letter h2 {
+  margin: 0 0 1rem;
+  font-family: var(--ip-display);
+  font-size: 1.6rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-bottom: 4px solid #111114;
+  padding-bottom: 0.5rem;
+}
+
+.ip-sig-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem;
+  margin-top: 2.25rem;
+}
+
+.ip-sig-line {
+  padding-top: 0.5rem;
+  border-top: 2px solid #111114;
+  font-family: var(--ip-mono);
+  font-size: 0.78rem;
+  color: #3a3a44;
+  text-transform: uppercase;
+}
+
+/* ---------- Brutalist Industrial Footer ---------- */
+
+.ip-footer {
+  background: var(--ip-black);
+  color: var(--ip-light);
+  border-top: 6px solid var(--ip-crimson);
+  margin-top: 3rem;
+}
+
+.ip-footer-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 2.75rem 1.5rem 2rem;
+  display: grid;
+  grid-template-columns: 1.4fr repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.ip-footer h4 {
+  margin: 0 0 0.85rem;
+  font-family: var(--ip-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ip-crimson);
+  border-bottom: 2px solid #2b2b34;
+  padding-bottom: 0.45rem;
+}
+
+.ip-footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ip-footer li {
+  margin-bottom: 0.5rem;
+}
+
+.ip-footer a {
+  color: #d4d4dc;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.ip-footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: var(--ip-crimson);
+  text-underline-offset: 4px;
+}
+
+.ip-footer-bottom {
+  border-top: 2px solid #26262e;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem 1.6rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-family: var(--ip-mono);
+  font-size: 0.72rem;
+  color: var(--ip-light-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 980px) {
+  .ip-poster-hero,
+  .ip-asym-showcase,
+  .ip-rail-grid,
+  .ip-black-card-body,
+  .ip-signin-wrap,
+  .ip-footer-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .ip-poster-copy,
+  .ip-signin-visual {
+    border-right: none;
+    border-bottom: var(--ip-border-heavy);
+  }
+
+  .ip-right-rail {
+    position: static;
+  }
+
+  .ip-ticker {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ip-grid-3,
+  .ip-grid-2,
+  .ip-sig-grid {
+    grid-template-columns: 1fr;
+  }
+}
