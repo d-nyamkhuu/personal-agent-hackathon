@@ -1,0 +1,15 @@
+# Native Smolfile for CancelGuard (pre-baked with Python 3.12 + openai-codex SDK + Playwright + Photon + TraceRoot)
+# Build the image and deploy to SmolVM Cloud with the commands in RUNNING.md (section 4).
+image = "registry.smolmachines.com/tenants/tenant-bfafc3dd2f1841829c4d1cf43ca6d7cb/cancelguard-agent-builder:v3"
+workdir = "/workspace"
+cpus = 2
+memory = 2048
+net = true
+
+[dev]
+volumes = ["..:/workspace"]
+env = [
+  "IN_SMOLVM=1",
+  "BROWSER_BACKEND=notte",
+  "PYTHONUNBUFFERED=1"
+]
