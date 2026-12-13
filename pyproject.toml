@@ -1,0 +1,42 @@
+[project]
+name = "cancelguard"
+version = "0.1.0"
+description = "Personal agent that cancels subscriptions on your behalf, plus DarkCancelBench, a 50-site benchmark of cancellation dark patterns."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+  "openai-codex>=0.177.4",
+  "photonhq-api~=0.12.0",
+  "python-socketio[asyncio_client]==5.18.1",
+  "aiohttp>=3.10.0",
+  "python-dotenv>=1.0.0",
+  "httpx>=0.27.0",
+  "playwright>=1.49.0",
+  "traceroot>=0.5.0",
+]
+
+[dependency-groups]
+# Tests and benchmark tooling: the DarkCancelBench server (workspace member) and the TraceRoot Harbor uploader.
+dev = [
+  "pytest>=8.3.0",
+  "dark-cancel-bench",
+  "traceroot-harbor",
+]
+
+[tool.uv.workspace]
+members = ["benchmark"]
+
+[tool.uv.sources]
+dark-cancel-bench = { workspace = true }
+traceroot-harbor = { git = "https://github.com/traceroot-ai/traceroot-harbor.git" }
+
+[tool.pytest.ini_options]
+testpaths = ["test_agent.py", "tests", "benchmark/tests"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["agent", "harbor_cancelguard"]
