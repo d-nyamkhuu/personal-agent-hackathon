@@ -1,0 +1,74 @@
+{
+  "trials": [
+    {
+      "task": {
+        "name": "dark-cancel-bench/09-pageleaf",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/09-pageleaf",
+        "checksum": "9355310d0a064f32"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/12-quickmail-club",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/12-quickmail-club",
+        "checksum": "063ad2598879c66b"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/15-soundwave",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/15-soundwave",
+        "checksum": "71fc607455f9a5d9"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/18-glowbox",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/18-glowbox",
+        "checksum": "e5098564b441db2e"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/22-fitpass",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/22-fitpass",
+        "checksum": "2f269a522a2dc747"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/23-velvetglow",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/23-velvetglow",
+        "checksum": "7b0dab5203638615"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/26-shieldkey",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/26-shieldkey",
+        "checksum": "0d49ffce010970f2"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/31-inkstream",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/31-inkstream",
+        "checksum": "af4bff96bd85fae5"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/40-tunnelshield",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/40-tunnelshield",
+        "checksum": "7753eec47f2a0a33"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/49-signal-radio",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/49-signal-radio",
+        "checksum": "27c50e062cd55cb9"
+      }
+    }
+  ]
+}

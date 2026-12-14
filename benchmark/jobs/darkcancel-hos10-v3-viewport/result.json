@@ -1,0 +1,9 @@
+{
+  "id": "149b220b-711e-5607-bd51-e86f6f1f66fe",
+  "started_at": "2026-12-13T22:14:53.806472Z",
+  "finished_at": "2026-12-13T22:19:49.036472Z",
+  "stats": {
+    "n_completed_trials": 10,
+    "n_retries": 0
+  }
+}

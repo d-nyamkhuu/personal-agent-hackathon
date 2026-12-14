@@ -1,0 +1,179 @@
+{
+  "trials": [
+    {
+      "task": {
+        "name": "dark-cancel-bench/01-harbor-review",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/01-harbor-review",
+        "checksum": "ea1d87aa818c0708"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/02-streamvault",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/02-streamvault",
+        "checksum": "fa14bd292b9f8fa9"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/03-gridmeet",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/03-gridmeet",
+        "checksum": "dcdff20026127ea7"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/05-careergrid",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/05-careergrid",
+        "checksum": "e6da7480daa64715"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/06-socialpulse",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/06-socialpulse",
+        "checksum": "96d0fe4c2deddf98"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/08-freshpress",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/08-freshpress",
+        "checksum": "3b63db10e93aa075"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/09-pageleaf",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/09-pageleaf",
+        "checksum": "9355310d0a064f32"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/12-quickmail-club",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/12-quickmail-club",
+        "checksum": "063ad2598879c66b"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/13-shieldnet-av",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/13-shieldnet-av",
+        "checksum": "ba40793a27497746"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/14-chartflow",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/14-chartflow",
+        "checksum": "905a4791d346a5c6"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/15-soundwave",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/15-soundwave",
+        "checksum": "71fc607455f9a5d9"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/17-suite365",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/17-suite365",
+        "checksum": "c56b0fd2e51854b8"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/18-glowbox",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/18-glowbox",
+        "checksum": "e5098564b441db2e"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/21-metricpulse",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/21-metricpulse",
+        "checksum": "7429c74f9275582d"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/23-velvetglow",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/23-velvetglow",
+        "checksum": "7b0dab5203638615"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/24-cartlaunch",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/24-cartlaunch",
+        "checksum": "51fbd503987a4d00"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/26-shieldkey",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/26-shieldkey",
+        "checksum": "0d49ffce010970f2"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/27-diagramlab",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/27-diagramlab",
+        "checksum": "286869f3dc8063a1"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/29-primecart",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/29-primecart",
+        "checksum": "a03884cc693f7290"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/31-inkstream",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/31-inkstream",
+        "checksum": "af4bff96bd85fae5"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/32-safeguard-home",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/32-safeguard-home",
+        "checksum": "144ace67824f6db2"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/34-haircare-rx",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/34-haircare-rx",
+        "checksum": "d98f84561b7d7ccf"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/35-orbitdomains",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/35-orbitdomains",
+        "checksum": "278baa1219dd9c5a"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/36-expatcircle",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/36-expatcircle",
+        "checksum": "530631d279968cc7"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/38-cloudframe",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/38-cloudframe",
+        "checksum": "caefc5ad72b932fe"
+      }
+    }
+  ]
+}

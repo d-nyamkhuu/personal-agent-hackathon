@@ -1,0 +1,74 @@
+{
+  "trials": [
+    {
+      "task": {
+        "name": "dark-cancel-bench/04-bundledrop",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/04-bundledrop",
+        "checksum": "eb66068d46bab7df"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/07-sportledger",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/07-sportledger",
+        "checksum": "ba15e9aca55b9743"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/10-recordcheck",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/10-recordcheck",
+        "checksum": "bdada48986acbf75"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/11-ballparkpass",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/11-ballparkpass",
+        "checksum": "bafc1ce3ca258052"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/16-notevault",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/16-notevault",
+        "checksum": "939a8feebb5bd939"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/20-copperpipe",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/20-copperpipe",
+        "checksum": "2c9137d7bb781e61"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/22-fitpass",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/22-fitpass",
+        "checksum": "2f269a522a2dc747"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/25-zenpolicy",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/25-zenpolicy",
+        "checksum": "8e5f63dce3e4d661"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/37-finwire",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/37-finwire",
+        "checksum": "2981fe7b6d917559"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/44-storyboards-io",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/44-storyboards-io",
+        "checksum": "2ceeffb5b5a5752d"
+      }
+    }
+  ]
+}

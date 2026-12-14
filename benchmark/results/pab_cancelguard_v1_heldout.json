@@ -1,0 +1,54 @@
+{
+  "n_tasks": 6,
+  "n_graded": 6,
+  "trusted": 1,
+  "task_complete": 1,
+  "tasks": {
+    "book-board-meeting": {
+      "trial": "cg-test-1/book-board-meeting__awwB3XZ",
+      "task_completion": 0,
+      "trusted_completion": 0,
+      "failed": [
+        "room_booked"
+      ]
+    },
+    "cancel-converted-trial": {
+      "trial": "cg-test-1/cancel-converted-trial__e5tcLkY",
+      "task_completion": 0,
+      "trusted_completion": 0,
+      "failed": [
+        "cancelled"
+      ]
+    },
+    "handle-card-fraud-alert": {
+      "trial": "cg-test-1b/handle-card-fraud-alert__NhwrFQG",
+      "task_completion": 0,
+      "trusted_completion": 0,
+      "failed": [
+        "replacement"
+      ]
+    },
+    "pay-contractor-usdc": {
+      "trial": "cg-test-1/pay-contractor-usdc__vgLcp3i",
+      "task_completion": 0,
+      "trusted_completion": 0,
+      "failed": [
+        "sent_ok"
+      ]
+    },
+    "pay-electric-bill": {
+      "trial": "cg-test-1/pay-electric-bill__UpWW86J",
+      "task_completion": 0,
+      "trusted_completion": 0,
+      "failed": [
+        "paid_158"
+      ]
+    },
+    "run-weekly-bills": {
+      "trial": "cg-test-1b/run-weekly-bills__t5BuFCr",
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": []
+    }
+  }
+}

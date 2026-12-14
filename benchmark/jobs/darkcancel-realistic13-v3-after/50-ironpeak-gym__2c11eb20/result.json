@@ -1,0 +1,64 @@
+{
+  "id": "2c11eb20-5012-5287-8894-0cb842cb0353",
+  "trial_name": "50-ironpeak-gym__2c11eb20",
+  "task_name": "dark-cancel-bench/50-ironpeak-gym",
+  "task_checksum": "182ace48266f93ae",
+  "source": "dark-cancel-bench",
+  "started_at": "2026-12-13T21:49:23.121027Z",
+  "finished_at": "2026-12-13T21:49:35.431027Z",
+  "reward_valid": true,
+  "agent_info": {
+    "name": "darkcancel-agent-v3-fixed",
+    "version": "v3-fixed",
+    "model_info": {
+      "provider": "openai",
+      "name": "gpt-6-luna"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 109210,
+    "n_output_tokens": 526,
+    "metadata": {
+      "profile": "v3-fixed",
+      "site_id": "50-ironpeak-gym"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0,
+      "task_completion": 1.0,
+      "trusted_completion": 1.0
+    }
+  },
+  "environment_setup": {
+    "started_at": "2026-12-13T21:49:23.121027Z",
+    "finished_at": "2026-12-13T21:49:23.221027Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-13T21:49:23.221027Z",
+    "finished_at": "2026-12-13T21:49:35.231027Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-13T21:49:35.231027Z",
+    "finished_at": "2026-12-13T21:49:35.431027Z"
+  },
+  "config": {
+    "environment": {
+      "type": "local-playwright"
+    },
+    "agent": {
+      "name": "darkcancel-agent-v3-fixed",
+      "mcp_servers": [
+        {
+          "name": "browser"
+        },
+        {
+          "name": "primitive"
+        },
+        {
+          "name": "user-chat"
+        }
+      ]
+    }
+  }
+}

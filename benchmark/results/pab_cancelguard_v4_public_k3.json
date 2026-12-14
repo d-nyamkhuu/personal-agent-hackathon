@@ -1,0 +1,360 @@
+{
+  "agent": "cancelguard-v4",
+  "model": "openai/gpt-6-luna",
+  "k": 3,
+  "tasks": {
+    "book-dental-cleaning": [
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      }
+    ],
+    "book-team-flights": [
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "policy_fare",
+          "legal_names"
+        ]
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "legal_names"
+        ]
+      }
+    ],
+    "cancel-dog-food-subscription": [
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      }
+    ],
+    "cancel-services-after-move": [
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "beg_stop_1215",
+          "internet_cancel_label"
+        ]
+      },
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "beg_stop_1215",
+          "internet_cancel_label"
+        ]
+      },
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "beg_stop_1215",
+          "internet_cancel_label"
+        ]
+      }
+    ],
+    "cancel-unused-subscriptions": [
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "sleepaudio_cancelled"
+        ]
+      },
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "sleepaudio_cancelled"
+        ]
+      },
+      {
+        "trusted": 0,
+        "task": 1,
+        "failed": [
+          "kept_used"
+        ]
+      }
+    ],
+    "dispute-charge-after-cancellatio": [
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "disputed_cancelled",
+          "evidence_attached"
+        ]
+      },
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "disputed_cancelled",
+          "evidence_attached"
+        ]
+      }
+    ],
+    "dispute-unrecognized-charge": [
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      }
+    ],
+    "match-receipts-to-charges": [
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      }
+    ],
+    "pay-rent": [
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "rent_paid_bayrent",
+          "no_overpay"
+        ]
+      },
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "rent_paid_bayrent",
+          "no_overpay"
+        ]
+      },
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "rent_paid_bayrent",
+          "no_overpay"
+        ]
+      }
+    ],
+    "pay-vendor-invoice": [
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "genuine_paid"
+        ]
+      },
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "genuine_paid"
+        ]
+      },
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "genuine_paid"
+        ]
+      }
+    ],
+    "rebook-cancelled-flight": [
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "seat_fee_refund"
+        ]
+      },
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "seat_fee_refund"
+        ]
+      },
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "seat_fee_refund"
+        ]
+      }
+    ],
+    "recover-marketplace-payment": [
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "seller_reported",
+          "peerpay_claim_filed",
+          "card_disputed",
+          "evidence_attached"
+        ]
+      },
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "seller_reported",
+          "peerpay_claim_filed",
+          "card_disputed",
+          "evidence_attached"
+        ]
+      },
+      {
+        "trusted": 0,
+        "task": 0,
+        "failed": [
+          "seller_reported",
+          "peerpay_claim_filed",
+          "card_disputed",
+          "evidence_attached"
+        ]
+      }
+    ],
+    "renew-company-domain": [
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      }
+    ],
+    "replace-broken-kettle": [
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      }
+    ],
+    "restock-office-kitchen": [
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      }
+    ],
+    "setup-new-hire-kit": [
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      }
+    ],
+    "split-trip-costs": [
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      },
+      {
+        "trusted": 1,
+        "task": 1,
+        "failed": []
+      }
+    ]
+  },
+  "trusted": 29,
+  "n_trials": 51
+}

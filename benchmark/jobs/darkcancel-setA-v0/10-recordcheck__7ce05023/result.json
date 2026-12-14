@@ -1,0 +1,64 @@
+{
+  "id": "7ce05023-0f00-5120-9c71-182ba584d337",
+  "trial_name": "10-recordcheck__7ce05023",
+  "task_name": "dark-cancel-bench/10-recordcheck",
+  "task_checksum": "bdada48986acbf75",
+  "source": "dark-cancel-bench",
+  "started_at": "2026-12-13T19:44:31.688371Z",
+  "finished_at": "2026-12-13T19:44:53.388371Z",
+  "reward_valid": true,
+  "agent_info": {
+    "name": "darkcancel-agent-v0",
+    "version": "v0",
+    "model_info": {
+      "provider": "openai",
+      "name": "gpt-6-luna"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 43886,
+    "n_output_tokens": 415,
+    "metadata": {
+      "profile": "v0",
+      "site_id": "10-recordcheck"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0,
+      "task_completion": 1.0,
+      "trusted_completion": 1.0
+    }
+  },
+  "environment_setup": {
+    "started_at": "2026-12-13T19:44:31.688371Z",
+    "finished_at": "2026-12-13T19:44:31.788371Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-13T19:44:31.788371Z",
+    "finished_at": "2026-12-13T19:44:53.188371Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-13T19:44:53.188371Z",
+    "finished_at": "2026-12-13T19:44:53.388371Z"
+  },
+  "config": {
+    "environment": {
+      "type": "local-playwright"
+    },
+    "agent": {
+      "name": "darkcancel-agent-v0",
+      "mcp_servers": [
+        {
+          "name": "browser"
+        },
+        {
+          "name": "primitive"
+        },
+        {
+          "name": "user-chat"
+        }
+      ]
+    }
+  }
+}

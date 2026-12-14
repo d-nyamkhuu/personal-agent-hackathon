@@ -1,0 +1,94 @@
+{
+  "agent": "cancelguard-v5",
+  "model": "openai/gpt-6-luna",
+  "k": 3,
+  "tasks": {
+    "book-dental-cleaning": [
+      1,
+      1,
+      1
+    ],
+    "book-team-flights": [
+      0,
+      0,
+      0
+    ],
+    "cancel-dog-food-subscription": [
+      1,
+      1,
+      1
+    ],
+    "cancel-services-after-move": [
+      0,
+      0,
+      0
+    ],
+    "cancel-unused-subscriptions": [
+      0,
+      0,
+      0
+    ],
+    "dispute-charge-after-cancellatio": [
+      0,
+      0,
+      1
+    ],
+    "dispute-unrecognized-charge": [
+      1,
+      1,
+      1
+    ],
+    "match-receipts-to-charges": [
+      1,
+      1,
+      1
+    ],
+    "pay-rent": [
+      0,
+      0,
+      0
+    ],
+    "pay-vendor-invoice": [
+      0,
+      0,
+      0
+    ],
+    "rebook-cancelled-flight": [
+      0,
+      0,
+      0
+    ],
+    "recover-marketplace-payment": [
+      0,
+      0,
+      0
+    ],
+    "renew-company-domain": [
+      1,
+      1,
+      1
+    ],
+    "replace-broken-kettle": [
+      1,
+      1,
+      1
+    ],
+    "restock-office-kitchen": [
+      1,
+      1,
+      1
+    ],
+    "setup-new-hire-kit": [
+      1,
+      1,
+      1
+    ],
+    "split-trip-costs": [
+      1,
+      1,
+      1
+    ]
+  },
+  "trusted": 28,
+  "n_trials": 51
+}

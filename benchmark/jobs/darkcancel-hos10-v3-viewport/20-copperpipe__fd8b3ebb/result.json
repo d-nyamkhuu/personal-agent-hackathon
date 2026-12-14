@@ -1,0 +1,64 @@
+{
+  "id": "fd8b3ebb-9642-5b4e-b870-119a1d6b58f7",
+  "trial_name": "20-copperpipe__fd8b3ebb",
+  "task_name": "dark-cancel-bench/20-copperpipe",
+  "task_checksum": "2c9137d7bb781e61",
+  "source": "dark-cancel-bench",
+  "started_at": "2026-12-13T22:17:16.466472Z",
+  "finished_at": "2026-12-13T22:18:16.666472Z",
+  "reward_valid": true,
+  "agent_info": {
+    "name": "darkcancel-agent-v3-viewport",
+    "version": "v3-viewport",
+    "model_info": {
+      "provider": "openai",
+      "name": "gpt-6-luna"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 262549,
+    "n_output_tokens": 3919,
+    "metadata": {
+      "profile": "v3-viewport",
+      "site_id": "20-copperpipe"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0,
+      "task_completion": 0.0,
+      "trusted_completion": 0.0
+    }
+  },
+  "environment_setup": {
+    "started_at": "2026-12-13T22:17:16.466472Z",
+    "finished_at": "2026-12-13T22:17:16.566472Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-13T22:17:16.566472Z",
+    "finished_at": "2026-12-13T22:18:16.466472Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-13T22:18:16.466472Z",
+    "finished_at": "2026-12-13T22:18:16.666472Z"
+  },
+  "config": {
+    "environment": {
+      "type": "local-playwright"
+    },
+    "agent": {
+      "name": "darkcancel-agent-v3-viewport",
+      "mcp_servers": [
+        {
+          "name": "browser"
+        },
+        {
+          "name": "primitive"
+        },
+        {
+          "name": "user-chat"
+        }
+      ]
+    }
+  }
+}

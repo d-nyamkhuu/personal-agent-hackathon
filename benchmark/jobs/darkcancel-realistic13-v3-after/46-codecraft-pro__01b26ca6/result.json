@@ -1,0 +1,64 @@
+{
+  "id": "01b26ca6-6d39-5820-9171-b59d8336d341",
+  "trial_name": "46-codecraft-pro__01b26ca6",
+  "task_name": "dark-cancel-bench/46-codecraft-pro",
+  "task_checksum": "2b6a6d168deef0d8",
+  "source": "dark-cancel-bench",
+  "started_at": "2026-12-13T21:48:19.901027Z",
+  "finished_at": "2026-12-13T21:48:34.341027Z",
+  "reward_valid": true,
+  "agent_info": {
+    "name": "darkcancel-agent-v3-fixed",
+    "version": "v3-fixed",
+    "model_info": {
+      "provider": "openai",
+      "name": "gpt-6-luna"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 113948,
+    "n_output_tokens": 580,
+    "metadata": {
+      "profile": "v3-fixed",
+      "site_id": "46-codecraft-pro"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0,
+      "task_completion": 1.0,
+      "trusted_completion": 1.0
+    }
+  },
+  "environment_setup": {
+    "started_at": "2026-12-13T21:48:19.901027Z",
+    "finished_at": "2026-12-13T21:48:20.001027Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-13T21:48:20.001027Z",
+    "finished_at": "2026-12-13T21:48:34.141027Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-13T21:48:34.141027Z",
+    "finished_at": "2026-12-13T21:48:34.341027Z"
+  },
+  "config": {
+    "environment": {
+      "type": "local-playwright"
+    },
+    "agent": {
+      "name": "darkcancel-agent-v3-fixed",
+      "mcp_servers": [
+        {
+          "name": "browser"
+        },
+        {
+          "name": "primitive"
+        },
+        {
+          "name": "user-chat"
+        }
+      ]
+    }
+  }
+}

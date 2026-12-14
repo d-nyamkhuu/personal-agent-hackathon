@@ -1,0 +1,64 @@
+{
+  "id": "5c271e2e-5668-524c-839e-a60f17046611",
+  "trial_name": "07-sportledger__5c271e2e",
+  "task_name": "dark-cancel-bench/07-sportledger",
+  "task_checksum": "ba15e9aca55b9743",
+  "source": "dark-cancel-bench",
+  "started_at": "2026-12-13T23:16:39.055804Z",
+  "finished_at": "2026-12-13T23:16:56.995804Z",
+  "reward_valid": true,
+  "agent_info": {
+    "name": "darkcancel-agent-v4",
+    "version": "v4",
+    "model_info": {
+      "provider": "openai",
+      "name": "gpt-6-luna"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 153263,
+    "n_output_tokens": 344,
+    "metadata": {
+      "profile": "v4",
+      "site_id": "07-sportledger"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0,
+      "task_completion": 1.0,
+      "trusted_completion": 1.0
+    }
+  },
+  "environment_setup": {
+    "started_at": "2026-12-13T23:16:39.055804Z",
+    "finished_at": "2026-12-13T23:16:39.155804Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-13T23:16:39.155804Z",
+    "finished_at": "2026-12-13T23:16:56.795804Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-13T23:16:56.795804Z",
+    "finished_at": "2026-12-13T23:16:56.995804Z"
+  },
+  "config": {
+    "environment": {
+      "type": "local-playwright"
+    },
+    "agent": {
+      "name": "darkcancel-agent-v4",
+      "mcp_servers": [
+        {
+          "name": "browser"
+        },
+        {
+          "name": "primitive"
+        },
+        {
+          "name": "user-chat"
+        }
+      ]
+    }
+  }
+}

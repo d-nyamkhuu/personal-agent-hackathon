@@ -1,0 +1,95 @@
+{
+  "trials": [
+    {
+      "task": {
+        "name": "dark-cancel-bench/19-designfolio",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/19-designfolio",
+        "checksum": "2ab2f64814a3e77e"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/28-charttrader",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/28-charttrader",
+        "checksum": "d57e3f0279fdbe56"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/30-cinepass",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/30-cinepass",
+        "checksum": "601ba2fcb5c56dfb"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/33-chefbox",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/33-chefbox",
+        "checksum": "82b2b7ede61f96f0"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/39-stockvault",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/39-stockvault",
+        "checksum": "83820531a6a6bcf2"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/40-tunnelshield",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/40-tunnelshield",
+        "checksum": "7753eec47f2a0a33"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/41-worksuite-trial",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/41-worksuite-trial",
+        "checksum": "4c5845e4c6891185"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/42-learnquest",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/42-learnquest",
+        "checksum": "d60078437f648af9"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/46-codecraft-pro",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/46-codecraft-pro",
+        "checksum": "2b6a6d168deef0d8"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/47-starlight-tv",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/47-starlight-tv",
+        "checksum": "559833caa3d086cd"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/48-metro-gazette",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/48-metro-gazette",
+        "checksum": "9a52b323a857ba73"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/49-signal-radio",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/49-signal-radio",
+        "checksum": "27c50e062cd55cb9"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/50-ironpeak-gym",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/50-ironpeak-gym",
+        "checksum": "182ace48266f93ae"
+      }
+    }
+  ]
+}

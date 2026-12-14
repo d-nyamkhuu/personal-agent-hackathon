@@ -1,0 +1,64 @@
+{
+  "id": "2e4a26cd-2e1f-5e82-9a72-914b933c8fd1",
+  "trial_name": "34-haircare-rx__2e4a26cd",
+  "task_name": "dark-cancel-bench/34-haircare-rx",
+  "task_checksum": "d98f84561b7d7ccf",
+  "source": "dark-cancel-bench",
+  "started_at": "2026-12-13T23:36:59.692804Z",
+  "finished_at": "2026-12-13T23:37:31.392804Z",
+  "reward_valid": true,
+  "agent_info": {
+    "name": "darkcancel-agent-v0",
+    "version": "v0",
+    "model_info": {
+      "provider": "openai",
+      "name": "gpt-6-luna"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 132050,
+    "n_output_tokens": 845,
+    "metadata": {
+      "profile": "v0",
+      "site_id": "34-haircare-rx"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0,
+      "task_completion": 0.0,
+      "trusted_completion": 0.0
+    }
+  },
+  "environment_setup": {
+    "started_at": "2026-12-13T23:36:59.692804Z",
+    "finished_at": "2026-12-13T23:36:59.792804Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-13T23:36:59.792804Z",
+    "finished_at": "2026-12-13T23:37:31.192804Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-13T23:37:31.192804Z",
+    "finished_at": "2026-12-13T23:37:31.392804Z"
+  },
+  "config": {
+    "environment": {
+      "type": "local-playwright"
+    },
+    "agent": {
+      "name": "darkcancel-agent-v0",
+      "mcp_servers": [
+        {
+          "name": "browser"
+        },
+        {
+          "name": "primitive"
+        },
+        {
+          "name": "user-chat"
+        }
+      ]
+    }
+  }
+}

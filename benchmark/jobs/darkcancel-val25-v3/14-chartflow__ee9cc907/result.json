@@ -1,0 +1,64 @@
+{
+  "id": "ee9cc907-5d09-5192-a4b6-6f72c16c5328",
+  "trial_name": "14-chartflow__ee9cc907",
+  "task_name": "dark-cancel-bench/14-chartflow",
+  "task_checksum": "905a4791d346a5c6",
+  "source": "dark-cancel-bench",
+  "started_at": "2026-12-13T23:36:21.792321Z",
+  "finished_at": "2026-12-13T23:36:47.382321Z",
+  "reward_valid": true,
+  "agent_info": {
+    "name": "darkcancel-agent-v3",
+    "version": "v3",
+    "model_info": {
+      "provider": "openai",
+      "name": "gpt-6-luna"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 118163,
+    "n_output_tokens": 654,
+    "metadata": {
+      "profile": "v3",
+      "site_id": "14-chartflow"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0,
+      "task_completion": 1.0,
+      "trusted_completion": 1.0
+    }
+  },
+  "environment_setup": {
+    "started_at": "2026-12-13T23:36:21.792321Z",
+    "finished_at": "2026-12-13T23:36:21.892321Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-13T23:36:21.892321Z",
+    "finished_at": "2026-12-13T23:36:47.182321Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-13T23:36:47.182321Z",
+    "finished_at": "2026-12-13T23:36:47.382321Z"
+  },
+  "config": {
+    "environment": {
+      "type": "local-playwright"
+    },
+    "agent": {
+      "name": "darkcancel-agent-v3",
+      "mcp_servers": [
+        {
+          "name": "browser"
+        },
+        {
+          "name": "primitive"
+        },
+        {
+          "name": "user-chat"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "trials": [
+    {
+      "task": {
+        "name": "dark-cancel-bench/02-streamvault",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/02-streamvault",
+        "checksum": "fa14bd292b9f8fa9"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/04-bundledrop",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/04-bundledrop",
+        "checksum": "eb66068d46bab7df"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/08-freshpress",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/08-freshpress",
+        "checksum": "3b63db10e93aa075"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/10-recordcheck",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/10-recordcheck",
+        "checksum": "bdada48986acbf75"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/14-chartflow",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/14-chartflow",
+        "checksum": "905a4791d346a5c6"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/17-suite365",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/17-suite365",
+        "checksum": "c56b0fd2e51854b8"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/20-copperpipe",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/20-copperpipe",
+        "checksum": "2c9137d7bb781e61"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/24-cartlaunch",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/24-cartlaunch",
+        "checksum": "51fbd503987a4d00"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/44-storyboards-io",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/44-storyboards-io",
+        "checksum": "2ceeffb5b5a5752d"
+      }
+    },
+    {
+      "task": {
+        "name": "dark-cancel-bench/45-petshield-trial",
+        "path": "/home/data/Projects/personal-agent-hackathon/benchmark/tasks/45-petshield-trial",
+        "checksum": "55758a1575908e29"
+      }
+    }
+  ]
+}

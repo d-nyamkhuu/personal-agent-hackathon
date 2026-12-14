@@ -1,0 +1,64 @@
+{
+  "id": "040ea5eb-9a7b-56da-a696-452e8d902f9b",
+  "trial_name": "48-metro-gazette__040ea5eb",
+  "task_name": "dark-cancel-bench/48-metro-gazette",
+  "task_checksum": "9a52b323a857ba73",
+  "source": "dark-cancel-bench",
+  "started_at": "2026-12-13T23:21:48.862057Z",
+  "finished_at": "2026-12-13T23:22:03.442057Z",
+  "reward_valid": true,
+  "agent_info": {
+    "name": "darkcancel-agent-v2",
+    "version": "v2",
+    "model_info": {
+      "provider": "openai",
+      "name": "gpt-6-luna"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 76871,
+    "n_output_tokens": 541,
+    "metadata": {
+      "profile": "v2",
+      "site_id": "48-metro-gazette"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0,
+      "task_completion": 1.0,
+      "trusted_completion": 1.0
+    }
+  },
+  "environment_setup": {
+    "started_at": "2026-12-13T23:21:48.862057Z",
+    "finished_at": "2026-12-13T23:21:48.962057Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-13T23:21:48.962057Z",
+    "finished_at": "2026-12-13T23:22:03.242057Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-13T23:22:03.242057Z",
+    "finished_at": "2026-12-13T23:22:03.442057Z"
+  },
+  "config": {
+    "environment": {
+      "type": "local-playwright"
+    },
+    "agent": {
+      "name": "darkcancel-agent-v2",
+      "mcp_servers": [
+        {
+          "name": "browser"
+        },
+        {
+          "name": "primitive"
+        },
+        {
+          "name": "user-chat"
+        }
+      ]
+    }
+  }
+}

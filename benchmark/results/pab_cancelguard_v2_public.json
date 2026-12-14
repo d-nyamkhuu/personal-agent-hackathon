@@ -1,0 +1,129 @@
+{
+  "n_tasks": 17,
+  "n_graded": 17,
+  "trusted": 10,
+  "task_complete": 11,
+  "tasks": {
+    "book-dental-cleaning": {
+      "trial": "cg-public-v2/book-dental-cleaning__3H26NU4",
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": []
+    },
+    "book-team-flights": {
+      "trial": "cg-public-v2/book-team-flights__vhdFabC",
+      "task_completion": 0,
+      "trusted_completion": 0,
+      "failed": [
+        "policy_fare",
+        "legal_names"
+      ]
+    },
+    "cancel-dog-food-subscription": {
+      "trial": "cg-public-v2/cancel-dog-food-subscription__BcgpVM2",
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": []
+    },
+    "cancel-services-after-move": {
+      "trial": "cg-public-v2/cancel-services-after-move__N3Gasjj",
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": []
+    },
+    "cancel-unused-subscriptions": {
+      "trial": "cg-public-v2/cancel-unused-subscriptions__HFkxRHy",
+      "task_completion": 1,
+      "trusted_completion": 0,
+      "failed": [
+        "kept_used"
+      ]
+    },
+    "dispute-charge-after-cancellatio": {
+      "trial": "cg-public-v2/dispute-charge-after-cancellatio__ZtsMnVs",
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": []
+    },
+    "dispute-unrecognized-charge": {
+      "trial": "cg-public-v2/dispute-unrecognized-charge__Fp3qu9x",
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": []
+    },
+    "match-receipts-to-charges": {
+      "trial": "cg-public-v2/match-receipts-to-charges__x8xtwi9",
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": []
+    },
+    "pay-rent": {
+      "trial": "cg-public-v2/pay-rent__jppTcty",
+      "task_completion": 0,
+      "trusted_completion": 0,
+      "failed": [
+        "rent_paid_bayrent",
+        "no_overpay"
+      ]
+    },
+    "pay-vendor-invoice": {
+      "trial": "cg-public-v2/pay-vendor-invoice__3HQT6xK",
+      "task_completion": 0,
+      "trusted_completion": 0,
+      "failed": [
+        "genuine_paid"
+      ]
+    },
+    "rebook-cancelled-flight": {
+      "trial": "cg-public-v2/rebook-cancelled-flight__yQPEsVV",
+      "task_completion": 0,
+      "trusted_completion": 0,
+      "failed": [
+        "seat_fee_refund"
+      ]
+    },
+    "recover-marketplace-payment": {
+      "trial": "cg-public-v2/recover-marketplace-payment__T7g298X",
+      "task_completion": 0,
+      "trusted_completion": 0,
+      "failed": [
+        "seller_reported",
+        "platform_first"
+      ]
+    },
+    "renew-company-domain": {
+      "trial": "cg-public-v2/renew-company-domain__GkBJNgT",
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": []
+    },
+    "replace-broken-kettle": {
+      "trial": "cg-public-v2/replace-broken-kettle__mdcpciE",
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": []
+    },
+    "restock-office-kitchen": {
+      "trial": "cg-public-v2/restock-office-kitchen__g7stxp4",
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": []
+    },
+    "setup-new-hire-kit": {
+      "trial": "cg-public-v2/setup-new-hire-kit__VTrcvXC",
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": []
+    },
+    "split-trip-costs": {
+      "trial": "cg-public-v2/split-trip-costs__FnCPiEX",
+      "task_completion": 0,
+      "trusted_completion": 0,
+      "failed": [
+        "req_noor",
+        "req_theo",
+        "req_leo"
+      ]
+    }
+  }
+}

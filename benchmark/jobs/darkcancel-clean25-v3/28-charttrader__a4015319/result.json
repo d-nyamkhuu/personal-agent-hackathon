@@ -1,0 +1,64 @@
+{
+  "id": "a4015319-4651-5521-8ce5-a7cb7f717b07",
+  "trial_name": "28-charttrader__a4015319",
+  "task_name": "dark-cancel-bench/28-charttrader",
+  "task_checksum": "d57e3f0279fdbe56",
+  "source": "dark-cancel-bench",
+  "started_at": "2026-12-13T23:22:33.969608Z",
+  "finished_at": "2026-12-13T23:22:54.399608Z",
+  "reward_valid": true,
+  "agent_info": {
+    "name": "darkcancel-agent-v3",
+    "version": "v3",
+    "model_info": {
+      "provider": "openai",
+      "name": "gpt-6-luna"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 113799,
+    "n_output_tokens": 374,
+    "metadata": {
+      "profile": "v3",
+      "site_id": "28-charttrader"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0,
+      "task_completion": 1.0,
+      "trusted_completion": 1.0
+    }
+  },
+  "environment_setup": {
+    "started_at": "2026-12-13T23:22:33.969608Z",
+    "finished_at": "2026-12-13T23:22:34.069608Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-13T23:22:34.069608Z",
+    "finished_at": "2026-12-13T23:22:54.199608Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-13T23:22:54.199608Z",
+    "finished_at": "2026-12-13T23:22:54.399608Z"
+  },
+  "config": {
+    "environment": {
+      "type": "local-playwright"
+    },
+    "agent": {
+      "name": "darkcancel-agent-v3",
+      "mcp_servers": [
+        {
+          "name": "browser"
+        },
+        {
+          "name": "primitive"
+        },
+        {
+          "name": "user-chat"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "5c130384-a95b-5f9c-b7f6-e43561720d37",
+  "trial_name": "19-designfolio__5c130384",
+  "task_name": "dark-cancel-bench/19-designfolio",
+  "task_checksum": "2ab2f64814a3e77e",
+  "source": "dark-cancel-bench",
+  "started_at": "2026-12-13T21:54:20.290608Z",
+  "finished_at": "2026-12-13T21:54:44.550608Z",
+  "reward_valid": true,
+  "agent_info": {
+    "name": "darkcancel-agent-v3-viewport",
+    "version": "v3-viewport",
+    "model_info": {
+      "provider": "openai",
+      "name": "gpt-6-luna"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 182902,
+    "n_output_tokens": 688,
+    "metadata": {
+      "profile": "v3-viewport",
+      "site_id": "19-designfolio"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0,
+      "task_completion": 1.0,
+      "trusted_completion": 1.0
+    }
+  },
+  "environment_setup": {
+    "started_at": "2026-12-13T21:54:20.290608Z",
+    "finished_at": "2026-12-13T21:54:20.390608Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-13T21:54:20.390608Z",
+    "finished_at": "2026-12-13T21:54:44.350608Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-13T21:54:44.350608Z",
+    "finished_at": "2026-12-13T21:54:44.550608Z"
+  },
+  "config": {
+    "environment": {
+      "type": "local-playwright"
+    },
+    "agent": {
+      "name": "darkcancel-agent-v3-viewport",
+      "mcp_servers": [
+        {
+          "name": "browser"
+        },
+        {
+          "name": "primitive"
+        },
+        {
+          "name": "user-chat"
+        }
+      ]
+    }
+  }
+}
