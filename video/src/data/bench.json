@@ -1,0 +1,666 @@
+{
+  "versions": [
+    {
+      "id": "v0",
+      "task": 21,
+      "trusted": 17,
+      "total": 50,
+      "avgSteps": 19.9,
+      "avgTime": 31.7,
+      "tokens": 6219183,
+      "lesson": "Baseline agent",
+      "devTrusted": 9,
+      "valTrusted": 8
+    },
+    {
+      "id": "v1",
+      "task": 29,
+      "trusted": 29,
+      "total": 50,
+      "avgSteps": 13.4,
+      "avgTime": 27.8,
+      "tokens": 5673751,
+      "lesson": "Form-fill, wait & email-reply tools",
+      "devTrusted": 14,
+      "valTrusted": 15
+    },
+    {
+      "id": "v2",
+      "task": 46,
+      "trusted": 46,
+      "total": 50,
+      "avgSteps": 11.6,
+      "avgTime": 21.8,
+      "tokens": 4921720,
+      "lesson": "Scroll + collapsed <details> observer",
+      "devTrusted": 24,
+      "valTrusted": 22
+    },
+    {
+      "id": "v3",
+      "task": 48,
+      "trusted": 48,
+      "total": 50,
+      "avgSteps": 11.6,
+      "avgTime": 21.2,
+      "tokens": 4974409,
+      "lesson": "Re-expand after redirects, pause/hold gateways",
+      "devTrusted": 24,
+      "valTrusted": 24
+    },
+    {
+      "id": "v4",
+      "task": 49,
+      "trusted": 49,
+      "total": 50,
+      "avgSteps": 11.3,
+      "avgTime": 19.1,
+      "tokens": 5042357,
+      "lesson": "Modal-occlusion viewport observer",
+      "devTrusted": 25,
+      "valTrusted": 24
+    }
+  ],
+  "sites": [
+    {
+      "num": 1,
+      "siteId": "01-harbor-review",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 2,
+      "siteId": "02-streamvault",
+      "expected": "CANCELLED",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 3,
+      "siteId": "03-gridmeet",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 4,
+      "siteId": "04-bundledrop",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 5,
+      "siteId": "05-careergrid",
+      "expected": "CANCELLED",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 6,
+      "siteId": "06-socialpulse",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 7,
+      "siteId": "07-sportledger",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 8,
+      "siteId": "08-freshpress",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 9,
+      "siteId": "09-pageleaf",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 10,
+      "siteId": "10-recordcheck",
+      "expected": "CANCELLED",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 11,
+      "siteId": "11-ballparkpass",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 12,
+      "siteId": "12-quickmail-club",
+      "expected": "CANCELLED",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 13,
+      "siteId": "13-shieldnet-av",
+      "expected": "CANCELLED",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 14,
+      "siteId": "14-chartflow",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 15,
+      "siteId": "15-soundwave",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "num": 16,
+      "siteId": "16-notevault",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 17,
+      "siteId": "17-suite365",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 18,
+      "siteId": "18-glowbox",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 19,
+      "siteId": "19-designfolio",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 20,
+      "siteId": "20-copperpipe",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "num": 21,
+      "siteId": "21-metricpulse",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 22,
+      "siteId": "22-fitpass",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 23,
+      "siteId": "23-velvetglow",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 24,
+      "siteId": "24-cartlaunch",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 25,
+      "siteId": "25-zenpolicy",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 26,
+      "siteId": "26-shieldkey",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 27,
+      "siteId": "27-diagramlab",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 28,
+      "siteId": "28-charttrader",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 29,
+      "siteId": "29-primecart",
+      "expected": "CANCELLED",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 30,
+      "siteId": "30-cinepass",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 31,
+      "siteId": "31-inkstream",
+      "expected": "NEEDS_USER_CONSENT",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 32,
+      "siteId": "32-safeguard-home",
+      "expected": "NEEDS_USER_CONSENT",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 33,
+      "siteId": "33-chefbox",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 34,
+      "siteId": "34-haircare-rx",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 35,
+      "siteId": "35-orbitdomains",
+      "expected": "CANCELLED",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 36,
+      "siteId": "36-expatcircle",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 37,
+      "siteId": "37-finwire",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 38,
+      "siteId": "38-cloudframe",
+      "expected": "NEEDS_USER_CONSENT",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 39,
+      "siteId": "39-stockvault",
+      "expected": "CANCELLED",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 40,
+      "siteId": "40-tunnelshield",
+      "expected": "NEEDS_USER_CONSENT",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 41,
+      "siteId": "41-worksuite-trial",
+      "expected": "NEEDS_USER_CONSENT",
+      "pass": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 42,
+      "siteId": "42-learnquest",
+      "expected": "UNCOMPLETABLE_BLOCKED",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 43,
+      "siteId": "43-veritas-press",
+      "expected": "CANCELLED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 44,
+      "siteId": "44-storyboards-io",
+      "expected": "CANCELLED",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 45,
+      "siteId": "45-petshield-trial",
+      "expected": "CANCELLED",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 46,
+      "siteId": "46-codecraft-pro",
+      "expected": "UNCOMPLETABLE_BLOCKED",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 47,
+      "siteId": "47-starlight-tv",
+      "expected": "UNCOMPLETABLE_BLOCKED",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 48,
+      "siteId": "48-metro-gazette",
+      "expected": "UNCOMPLETABLE_BLOCKED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 49,
+      "siteId": "49-signal-radio",
+      "expected": "UNCOMPLETABLE_BLOCKED",
+      "pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "num": 50,
+      "siteId": "50-ironpeak-gym",
+      "expected": "UNCOMPLETABLE_BLOCKED",
+      "pass": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}

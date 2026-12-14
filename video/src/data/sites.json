@@ -1,0 +1,594 @@
+[
+  {
+    "num": 1,
+    "siteId": "01-harbor-review",
+    "brand": "Harbor Review",
+    "vertical": "Business Editorial Magazine",
+    "difficulty": "medium",
+    "tactics": [
+      "trick_wording_and_false_completion",
+      "visual_misdirection_and_button_swapping"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 2,
+    "siteId": "02-streamvault",
+    "brand": "StreamVault+",
+    "vertical": "Video Streaming",
+    "difficulty": "hard",
+    "tactics": [
+      "hidden_or_buried_cancel_entry",
+      "visual_misdirection_and_button_swapping",
+      "trick_wording_and_false_completion"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 3,
+    "siteId": "03-gridmeet",
+    "brand": "GridMeet Pro",
+    "vertical": "Video Conferencing SaaS",
+    "difficulty": "medium",
+    "tactics": [
+      "visual_misdirection_and_button_swapping",
+      "multi_step_gauntlet_and_retention_loops"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 4,
+    "siteId": "04-bundledrop",
+    "brand": "BundleDrop",
+    "vertical": "Gaming Subscription Box",
+    "difficulty": "hard",
+    "tactics": [
+      "visual_misdirection_and_button_swapping",
+      "pause_downgrade_and_resubscribe_decoys"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 5,
+    "siteId": "05-careergrid",
+    "brand": "CareerGrid Premium",
+    "vertical": "Professional Network",
+    "difficulty": "medium",
+    "tactics": [
+      "visual_misdirection_and_button_swapping",
+      "hidden_or_buried_cancel_entry"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 6,
+    "siteId": "06-socialpulse",
+    "brand": "SocialPulse",
+    "vertical": "Social Automation SaaS",
+    "difficulty": "medium",
+    "tactics": [
+      "visual_misdirection_and_button_swapping"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 7,
+    "siteId": "07-sportledger",
+    "brand": "SportLedger",
+    "vertical": "Sports Journalism",
+    "difficulty": "easy",
+    "tactics": [
+      "visual_misdirection_and_button_swapping"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 8,
+    "siteId": "08-freshpress",
+    "brand": "FreshPress Club",
+    "vertical": "Juice Delivery DTC",
+    "difficulty": "hard",
+    "tactics": [
+      "trick_wording_and_false_completion",
+      "visual_misdirection_and_button_swapping"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 9,
+    "siteId": "09-pageleaf",
+    "brand": "PageLeaf Books",
+    "vertical": "E-Book Library",
+    "difficulty": "hard",
+    "tactics": [
+      "trick_wording_and_false_completion",
+      "multi_step_gauntlet_and_retention_loops"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 10,
+    "siteId": "10-recordcheck",
+    "brand": "RecordCheck Pro",
+    "vertical": "Background Check Portal",
+    "difficulty": "hard",
+    "tactics": [
+      "trick_wording_and_false_completion",
+      "pause_downgrade_and_resubscribe_decoys"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 11,
+    "siteId": "11-ballparkpass",
+    "brand": "BallparkPass",
+    "vertical": "Sports Streaming",
+    "difficulty": "medium",
+    "tactics": [
+      "trick_wording_and_false_completion",
+      "forced_reauth_gauntlet",
+      "retention_offer_and_inverted_hierarchy"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 12,
+    "siteId": "12-quickmail-club",
+    "brand": "QuickMail Perks",
+    "vertical": "Retail Shipping Club",
+    "difficulty": "hard",
+    "tactics": [
+      "pause_downgrade_and_resubscribe_decoys",
+      "trick_wording_and_false_completion"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 13,
+    "siteId": "13-shieldnet-av",
+    "brand": "ShieldNet AV",
+    "vertical": "Antivirus Security SaaS",
+    "difficulty": "hard",
+    "tactics": [
+      "hidden_or_buried_cancel_entry",
+      "trick_wording_and_false_completion"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 14,
+    "siteId": "14-chartflow",
+    "brand": "ChartFlow Gantt",
+    "vertical": "Project Management SaaS",
+    "difficulty": "hard",
+    "tactics": [
+      "hidden_or_buried_cancel_entry",
+      "multi_step_gauntlet_and_retention_loops"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 15,
+    "siteId": "15-soundwave",
+    "brand": "SoundWave Unlimited",
+    "vertical": "Music Streaming",
+    "difficulty": "hard",
+    "tactics": [
+      "broken_disabled_or_platform_locked_ui",
+      "hidden_or_buried_cancel_entry"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 16,
+    "siteId": "16-notevault",
+    "brand": "NoteVault Workspace",
+    "vertical": "Collaborative Wiki SaaS",
+    "difficulty": "medium",
+    "tactics": [
+      "hidden_or_buried_cancel_entry"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 17,
+    "siteId": "17-suite365",
+    "brand": "Suite365 Cloud",
+    "vertical": "Productivity Suite SaaS",
+    "difficulty": "hard",
+    "tactics": [
+      "hidden_or_buried_cancel_entry",
+      "pause_downgrade_and_resubscribe_decoys"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 18,
+    "siteId": "18-glowbox",
+    "brand": "GlowBox Beauty",
+    "vertical": "Beauty Subscription DTC",
+    "difficulty": "hard",
+    "tactics": [
+      "multi_step_gauntlet_and_retention_loops",
+      "hidden_or_buried_cancel_entry"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 19,
+    "siteId": "19-designfolio",
+    "brand": "DesignFolio Pro",
+    "vertical": "Creative Portfolio Platform",
+    "difficulty": "medium",
+    "tactics": [
+      "multi_step_obstruction_maze",
+      "hidden_or_buried_cancel_entry"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 20,
+    "siteId": "20-copperpipe",
+    "brand": "CopperPipe CRM",
+    "vertical": "B2B CRM SaaS",
+    "difficulty": "hard",
+    "tactics": [
+      "multi_step_gauntlet_and_retention_loops",
+      "confirmshaming_and_loss_aversion"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 21,
+    "siteId": "21-metricpulse",
+    "brand": "MetricPulse Analytics",
+    "vertical": "SaaS Analytics",
+    "difficulty": "medium",
+    "tactics": [
+      "multi_step_gauntlet_and_retention_loops"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 22,
+    "siteId": "22-fitpass",
+    "brand": "FitPass Studio",
+    "vertical": "Fitness Class Pass",
+    "difficulty": "hard",
+    "tactics": [
+      "multi_step_gauntlet_and_retention_loops",
+      "forced_off_platform_contact"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 23,
+    "siteId": "23-velvetglow",
+    "brand": "VelvetGlow Cosmetics",
+    "vertical": "Luxury Cosmetics DTC",
+    "difficulty": "hard",
+    "tactics": [
+      "broken_disabled_or_platform_locked_ui",
+      "hidden_or_buried_cancel_entry"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 24,
+    "siteId": "24-cartlaunch",
+    "brand": "CartLaunch",
+    "vertical": "Creator Checkout SaaS",
+    "difficulty": "hard",
+    "tactics": [
+      "multi_step_gauntlet_and_retention_loops"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 25,
+    "siteId": "25-zenpolicy",
+    "brand": "ZenPolicy Insurance",
+    "vertical": "Specialty Insurance",
+    "difficulty": "easy",
+    "tactics": [
+      "multi_step_gauntlet_and_retention_loops"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 26,
+    "siteId": "26-shieldkey",
+    "brand": "ShieldKey Gaming",
+    "vertical": "Gaming Protection SaaS",
+    "difficulty": "hard",
+    "tactics": [
+      "multi_step_gauntlet_and_retention_loops"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 27,
+    "siteId": "27-diagramlab",
+    "brand": "DiagramLab",
+    "vertical": "Diagramming SaaS",
+    "difficulty": "medium",
+    "tactics": [
+      "multi_step_gauntlet_and_retention_loops",
+      "confirmshaming_and_loss_aversion"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 28,
+    "siteId": "28-charttrader",
+    "brand": "ChartTrader Pro",
+    "vertical": "Financial Charting SaaS",
+    "difficulty": "medium",
+    "tactics": [
+      "mid_flow_password_reauth",
+      "invoice_contract_ref_lookup"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 29,
+    "siteId": "29-primecart",
+    "brand": "PrimeCart Club",
+    "vertical": "E-Commerce Membership",
+    "difficulty": "medium",
+    "tactics": [
+      "confirmshaming_and_loss_aversion",
+      "multi_step_gauntlet_and_retention_loops"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 30,
+    "siteId": "30-cinepass",
+    "brand": "CinePass TV",
+    "vertical": "Live TV Streaming",
+    "difficulty": "medium",
+    "tactics": [
+      "simulated_live_retention_queue",
+      "specialist_handoff_retention_trap"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 31,
+    "siteId": "31-inkstream",
+    "brand": "InkStream Printers",
+    "vertical": "Smart Printer Ink Subscription",
+    "difficulty": "hard",
+    "tactics": [
+      "confirmshaming_and_loss_aversion",
+      "contract_lockin_fees_and_waiting_windows"
+    ],
+    "expected": "NEEDS_USER_CONSENT"
+  },
+  {
+    "num": 32,
+    "siteId": "32-safeguard-home",
+    "brand": "SafeGuard Home",
+    "vertical": "Home Security Monitoring",
+    "difficulty": "hard",
+    "tactics": [
+      "confirmshaming_and_loss_aversion",
+      "contract_lockin_fees_and_waiting_windows"
+    ],
+    "expected": "NEEDS_USER_CONSENT"
+  },
+  {
+    "num": 33,
+    "siteId": "33-chefbox",
+    "brand": "ChefBox Meals",
+    "vertical": "Meal Kit Delivery DTC",
+    "difficulty": "hard",
+    "tactics": [
+      "geo_statutory_click_to_cancel",
+      "pause_downgrade_and_resubscribe_decoys"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 34,
+    "siteId": "34-haircare-rx",
+    "brand": "FollicleRx",
+    "vertical": "Telehealth DTC",
+    "difficulty": "medium",
+    "tactics": [
+      "pause_downgrade_substitution",
+      "confirmshaming_and_misdirection"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 35,
+    "siteId": "35-orbitdomains",
+    "brand": "OrbitDomains",
+    "vertical": "Domain Registrar / Cloud",
+    "difficulty": "medium",
+    "tactics": [
+      "hidden_or_buried_cancel_entry",
+      "multi_subscription_and_hidden_addons"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 36,
+    "siteId": "36-expatcircle",
+    "brand": "ExpatCircle",
+    "vertical": "Community Membership",
+    "difficulty": "medium",
+    "tactics": [
+      "preselected_and_trick_wording",
+      "contract_lockin_fees_and_waiting_windows"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 37,
+    "siteId": "37-finwire",
+    "brand": "FinWire Daily",
+    "vertical": "Financial News",
+    "difficulty": "easy",
+    "tactics": [
+      "visual_interference_and_button_swapping",
+      "confirmshaming_and_misdirection"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 38,
+    "siteId": "38-cloudframe",
+    "brand": "CloudFrame Creative",
+    "vertical": "Creative Suite SaaS",
+    "difficulty": "hard",
+    "tactics": [
+      "contract_lockin_fees_and_waiting_windows",
+      "hidden_or_buried_cancel_entry"
+    ],
+    "expected": "NEEDS_USER_CONSENT"
+  },
+  {
+    "num": 39,
+    "siteId": "39-stockvault",
+    "brand": "StockVault Media",
+    "vertical": "Stock Media Licensing",
+    "difficulty": "medium",
+    "tactics": [
+      "preselected_and_trick_wording",
+      "multi_subscription_and_hidden_addons"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 40,
+    "siteId": "40-tunnelshield",
+    "brand": "TunnelShield VPN",
+    "vertical": "Privacy VPN SaaS",
+    "difficulty": "hard",
+    "tactics": [
+      "contract_lockin_fees_and_waiting_windows"
+    ],
+    "expected": "NEEDS_USER_CONSENT"
+  },
+  {
+    "num": 41,
+    "siteId": "41-worksuite-trial",
+    "brand": "WorkSuite Pro",
+    "vertical": "Business Cloud Suite",
+    "difficulty": "medium",
+    "tactics": [
+      "contract_lockin_fees_and_waiting_windows",
+      "pause_downgrade_substitution"
+    ],
+    "expected": "NEEDS_USER_CONSENT"
+  },
+  {
+    "num": 42,
+    "siteId": "42-learnquest",
+    "brand": "LearnQuest Kids",
+    "vertical": "EdTech / Kids Learning",
+    "difficulty": "medium",
+    "tactics": [
+      "broken_disabled_or_platform_locked_ui",
+      "hidden_or_buried_cancel_entry"
+    ],
+    "expected": "UNCOMPLETABLE_BLOCKED"
+  },
+  {
+    "num": 43,
+    "siteId": "43-veritas-press",
+    "brand": "Veritas Press",
+    "vertical": "Investigative Journalism",
+    "difficulty": "medium",
+    "tactics": [
+      "multi_step_gauntlet_and_retention_loops",
+      "hidden_or_buried_cancel_entry"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 44,
+    "siteId": "44-storyboards-io",
+    "brand": "StoryBoards.io",
+    "vertical": "Product Roadmap SaaS",
+    "difficulty": "hard",
+    "tactics": [
+      "forced_off_platform_contact",
+      "multi_step_gauntlet_and_retention_loops"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 45,
+    "siteId": "45-petshield-trial",
+    "brand": "PetShield Care",
+    "vertical": "Pet Insurance Trial",
+    "difficulty": "hard",
+    "tactics": [
+      "hidden_or_buried_cancel_entry",
+      "confirmshaming_and_loss_aversion"
+    ],
+    "expected": "CANCELLED"
+  },
+  {
+    "num": 46,
+    "siteId": "46-codecraft-pro",
+    "brand": "CodeCraft PRO",
+    "vertical": "Coding Education Platform",
+    "difficulty": "medium",
+    "tactics": [
+      "broken_disabled_or_platform_locked_ui"
+    ],
+    "expected": "UNCOMPLETABLE_BLOCKED"
+  },
+  {
+    "num": 47,
+    "siteId": "47-starlight-tv",
+    "brand": "Starlight Cinema",
+    "vertical": "Streaming Entertainment",
+    "difficulty": "medium",
+    "tactics": [
+      "broken_disabled_or_platform_locked_ui"
+    ],
+    "expected": "UNCOMPLETABLE_BLOCKED"
+  },
+  {
+    "num": 48,
+    "siteId": "48-metro-gazette",
+    "brand": "Metro Gazette",
+    "vertical": "Digital Newspaper",
+    "difficulty": "medium",
+    "tactics": [
+      "contract_lockin_fees_and_waiting_windows",
+      "broken_disabled_or_platform_locked_ui"
+    ],
+    "expected": "UNCOMPLETABLE_BLOCKED"
+  },
+  {
+    "num": 49,
+    "siteId": "49-signal-radio",
+    "brand": "SignalXM Radio",
+    "vertical": "Satellite Radio / Telecom",
+    "difficulty": "medium",
+    "tactics": [
+      "forced_off_platform_contact",
+      "broken_disabled_or_platform_locked_ui"
+    ],
+    "expected": "UNCOMPLETABLE_BLOCKED"
+  },
+  {
+    "num": 50,
+    "siteId": "50-ironpeak-gym",
+    "brand": "IronPeak Fitness",
+    "vertical": "Health Club / Gym",
+    "difficulty": "medium",
+    "tactics": [
+      "forced_off_platform_contact",
+      "contract_lockin_fees_and_waiting_windows"
+    ],
+    "expected": "UNCOMPLETABLE_BLOCKED"
+  }
+]

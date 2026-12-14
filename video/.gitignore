@@ -1,0 +1,4 @@
+node_modules/
+out/
+# raw footage + private iMessage screenshots (contain a phone number)
+raw/
