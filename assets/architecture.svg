@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 468" width="960" height="468" role="img" aria-label="CancelGuard System Architecture">
+  <defs>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1.5 2 L 8 5 L 1.5 8 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1.5 2 L 8 5 L 1.5 8 z" fill="#64748B"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1.5 2 L 8 5 L 1.5 8 z" fill="#2563EB"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas (crisp on both light and dark GitHub themes) -->
+  <rect x="0.5" y="0.5" width="959" height="467" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="32" y="36" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A">CancelGuard Architecture</text>
+  <text x="32" y="55" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#64748B">iMessage control plane · Isolated SmolVM microVM · Notte Cloud Browser &amp; Vault · Primitive Email · TraceRoot</text>
+
+  <!-- ==================== LEFT COLUMN: USER & PHOTON ==================== -->
+  <!-- User Card -->
+  <rect x="32" y="108" width="176" height="104" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="46" y="122" width="66" height="20" rx="10" fill="#EFF6FF"/>
+  <text x="79" y="135.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.5" fill="#2563EB">IMESSAGE</text>
+  <text x="46" y="164" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">User</text>
+  <text x="46" y="182" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569">"Cancel my plan"</text>
+  <text x="46" y="198" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569">Live YES / NO approval</text>
+
+  <!-- Photon 2.0 Card -->
+  <rect x="32" y="268" width="176" height="114" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="46" y="282" width="80" height="20" rx="10" fill="#F1F5F9"/>
+  <text x="86" y="295.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.5" fill="#334155">PHOTON 2.0</text>
+  <text x="46" y="324" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">iMessage Bridge</text>
+  <text x="46" y="342" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748B">agent/photon.py</text>
+  <text x="46" y="362" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569">Sender allowlist · WS stream</text>
+
+  <!-- Vertical Arrow: User <-> Photon -->
+  <path d="M 120 216 L 120 264" fill="none" stroke="#0F172A" stroke-width="1.5" marker-start="url(#arrow-dark)" marker-end="url(#arrow-dark)"/>
+
+  <!-- ==================== CENTER: SMOLVM MICROVM BOUNDARY ==================== -->
+  <rect x="252" y="78" width="388" height="360" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <rect x="268" y="92" width="154" height="22" rx="11" fill="#0F172A"/>
+  <text x="345" y="106.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.5" fill="#FFFFFF">SMOLVM CLOUD MICROVM</text>
+  <text x="430" y="106.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#64748B">cancelguard-agent · --secret-env</text>
+
+  <!-- Card 1: OpenAI Codex SDK -->
+  <rect x="272" y="128" width="348" height="92" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <rect x="286" y="140" width="114" height="20" rx="10" fill="#EFF6FF"/>
+  <text x="343" y="153.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.5" fill="#2563EB">OPENAI CODEX SDK</text>
+  <text x="286" y="180" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Persistent Agent Thread</text>
+  <text x="286" y="197" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748B">agent/core.py · agent/codex_runtime.py</text>
+  <text x="286" y="212" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">Standing rules + dark-pattern playbook · zero raw passwords</text>
+
+  <!-- Card 2: Streamable HTTP MCP -->
+  <rect x="272" y="242" width="348" height="76" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="286" y="254" width="136" height="20" rx="10" fill="#F1F5F9"/>
+  <text x="354" y="267.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.5" fill="#334155">STREAMABLE HTTP MCP</text>
+  <text x="286" y="293" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">CancelGuard Tool Server</text>
+  <text x="286" y="309" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748B">agent/tools.py · browser_* · primitive_* · approval</text>
+
+  <!-- Card 3: Trust Gate -->
+  <rect x="272" y="340" width="348" height="82" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="286" y="352" width="84" height="20" rx="10" fill="#F1F5F9"/>
+  <text x="328" y="365.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.5" fill="#334155">TRUST GATE</text>
+  <text x="286" y="391" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Spend Caps &amp; Fee Cross-Check</text>
+  <text x="286" y="408" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">$100/cancel · $200/day · page verification · fail-closed</text>
+
+  <!-- Internal VM vertical arrows -->
+  <path d="M 446 223 L 446 239" fill="none" stroke="#0F172A" stroke-width="1.5" marker-start="url(#arrow-dark)" marker-end="url(#arrow-dark)"/>
+  <path d="M 446 321 L 446 337" fill="none" stroke="#64748B" stroke-width="1.4" marker-start="url(#arrow-muted)" marker-end="url(#arrow-muted)"/>
+
+  <!-- Clean orthogonal connectors: Left <-> Center -->
+  <!-- Photon <-> Codex Thread -->
+  <path d="M 212 312 L 228 312 Q 234 312 234 306 L 234 180 Q 234 174 240 174 L 268 174" fill="none" stroke="#2563EB" stroke-width="1.6" marker-start="url(#arrow-blue)" marker-end="url(#arrow-blue)"/>
+  <!-- Trust Gate -> Photon (approval pause) -->
+  <path d="M 272 381 L 234 381 Q 228 381 228 375 L 228 344 Q 228 338 222 338 L 212 338" fill="none" stroke="#64748B" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arrow-muted)"/>
+
+  <!-- ==================== RIGHT COLUMN: STACK SERVICES ==================== -->
+  <!-- Notte + Vault -->
+  <rect x="692" y="92" width="236" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="706" y="105" width="98" height="20" rx="10" fill="#EFF6FF"/>
+  <text x="755" y="118.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.5" fill="#2563EB">NOTTE + VAULT</text>
+  <text x="706" y="144" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Cloud Chromium Browser</text>
+  <text x="706" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748B">agent/browser.py · CDP</text>
+  <text x="706" y="177" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">Live viewer · secret-free Vault fill</text>
+
+  <!-- Primitive Email -->
+  <rect x="692" y="212" width="236" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="706" y="225" width="106" height="20" rx="10" fill="#F1F5F9"/>
+  <text x="759" y="238.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.5" fill="#334155">PRIMITIVE EMAIL</text>
+  <text x="706" y="264" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Live Agent Inbox</text>
+  <text x="706" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748B">agent/primitive_client.py</text>
+  <text x="706" y="297" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">OTP codes, confirm links &amp; replies</text>
+
+  <!-- TraceRoot -->
+  <rect x="692" y="332" width="236" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="706" y="345" width="84" height="20" rx="10" fill="#F1F5F9"/>
+  <text x="748" y="358.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.5" fill="#334155">TRACEROOT</text>
+  <text x="706" y="384" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Tracing &amp; Self-Learning</text>
+  <text x="706" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748B">agent/tracing.py · learn.py</text>
+  <text x="706" y="417" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">Redacted spans · 250 Harbor traces</text>
+
+  <!-- Clean orthogonal bus: MCP Tool Server -> Right Stack Services (zero crossing!) -->
+  <!-- Bus spine at x=664 -->
+  <path d="M 620 261 L 688 261" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-muted)"/>
+  <path d="M 664 261 L 664 147 Q 664 141 670 141 L 688 141" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-muted)"/>
+  <path d="M 664 261 L 664 375 Q 664 381 670 381 L 688 381" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-muted)"/>
+  <circle cx="664" cy="261" r="3" fill="#64748B"/>
+</svg>

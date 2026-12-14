@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="DarkCancelBench 5-Stage Trace-Driven Improvement Loop">
+  <!-- Outer Canvas (matches architecture.svg design system) -->
+  <rect x="0.5" y="0.5" width="959" height="419" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="32" y="36" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A">Trace-Driven Evaluation Loop (DarkCancelBench · All 50 Sites)</text>
+  <text x="32" y="55" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#64748B">Trusted Completion % under strict --viewport-only perception · gpt-6-luna · 250 verified TraceRoot traces</text>
+
+  <!-- Legend (clean pill bar top-right) -->
+  <g transform="translate(556, 26)">
+    <line x1="0" y1="8" x2="18" y2="8" stroke="#0F172A" stroke-width="2.8" stroke-linecap="round"/>
+    <circle cx="9" cy="8" r="3.5" fill="#0F172A"/>
+    <text x="24" y="12" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#0F172A">Full 50/50</text>
+
+    <line x1="100" y1="8" x2="118" y2="8" stroke="#2563EB" stroke-width="2" stroke-dasharray="5 3" stroke-linecap="round"/>
+    <circle cx="109" cy="8" r="3" fill="#2563EB"/>
+    <text x="124" y="12" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#475569">Dev 25</text>
+
+    <line x1="184" y1="8" x2="202" y2="8" stroke="#94A3B8" stroke-width="2" stroke-dasharray="2 3" stroke-linecap="round"/>
+    <circle cx="193" cy="8" r="3" fill="#94A3B8"/>
+    <text x="208" y="12" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#475569">Held-Out Val 25</text>
+  </g>
+
+  <!-- Chart Panel Background -->
+  <rect x="32" y="76" width="712" height="316" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Plot Area: x from 84 to 716, y from 108 (100%) to 328 (0%) -> h = 220 -->
+  <!-- Gridlines: 100%, 75%, 50%, 25%, 0% -->
+  <line x1="84" y1="108" x2="716" y2="108" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="163" x2="716" y2="163" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="218" x2="716" y2="218" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="273" x2="716" y2="273" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="328" x2="716" y2="328" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <!-- Y-Axis Labels -->
+  <text x="74" y="112" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">100%</text>
+  <text x="74" y="167" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">75%</text>
+  <text x="74" y="222" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">50%</text>
+  <text x="74" y="277" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">25%</text>
+  <text x="74" y="332" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">0%</text>
+
+  <!-- X positions: v0=126, v1=262, v2=398, v3=534, v4=670 -->
+  <!-- Y formula: y = 328 - (pct/100)*220 -->
+  <!-- Subtle vertical guide lines -->
+  <line x1="126" y1="108" x2="126" y2="328" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="2 3"/>
+  <line x1="262" y1="108" x2="262" y2="328" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="2 3"/>
+  <line x1="398" y1="108" x2="398" y2="328" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="2 3"/>
+  <line x1="534" y1="108" x2="534" y2="328" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="2 3"/>
+  <line x1="670" y1="108" x2="670" y2="328" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="2 3"/>
+
+  <!-- Dev 25 (clean25, Blue): 36%->248.8, 56%->204.8, 96%->116.8, 96%->116.8, 100%->108.0 -->
+  <polyline fill="none" stroke="#2563EB" stroke-width="2" stroke-dasharray="5 3" stroke-linejoin="round"
+    points="126,248.8 262,204.8 398,116.8 534,116.8 670,108.0"/>
+  <circle cx="126" cy="248.8" r="3.2" fill="#2563EB"/>
+  <circle cx="262" cy="204.8" r="3.2" fill="#2563EB"/>
+  <circle cx="398" cy="116.8" r="3.2" fill="#2563EB"/>
+  <circle cx="534" cy="116.8" r="3.2" fill="#2563EB"/>
+  <circle cx="670" cy="108.0" r="3.8" fill="#2563EB"/>
+
+  <!-- Held-Out Val 25 (val25, Muted Slate): 32%->257.6, 60%->196.0, 88%->134.4, 96%->116.8, 96%->116.8 -->
+  <polyline fill="none" stroke="#94A3B8" stroke-width="2" stroke-dasharray="2 3" stroke-linejoin="round"
+    points="126,257.6 262,196.0 398,134.4 534,116.8 670,116.8"/>
+  <circle cx="126" cy="257.6" r="3.2" fill="#94A3B8"/>
+  <circle cx="262" cy="196.0" r="3.2" fill="#94A3B8"/>
+  <circle cx="398" cy="134.4" r="3.2" fill="#94A3B8"/>
+  <circle cx="534" cy="116.8" r="3.2" fill="#94A3B8"/>
+  <circle cx="670" cy="116.8" r="3.8" fill="#94A3B8"/>
+
+  <!-- Full 50/50 (Dark Slate): 34%->253.2, 58%->200.4, 92%->125.6, 96%->116.8, 98%->112.4 -->
+  <polyline fill="none" stroke="#0F172A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"
+    points="126,253.2 262,200.4 398,125.6 534,116.8 670,112.4"/>
+  <circle cx="126" cy="253.2" r="5" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5"/>
+  <circle cx="262" cy="200.4" r="5" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5"/>
+  <circle cx="398" cy="125.6" r="5" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5"/>
+  <circle cx="534" cy="116.8" r="5" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5"/>
+  <circle cx="670" cy="112.4" r="5.5" fill="#0F172A"/>
+
+  <!-- Data Labels (crisp white pill backing so labels never collide with grid/lines) -->
+  <rect x="86" y="220" width="80" height="20" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="126" y="233.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">34% (17/50)</text>
+
+  <rect x="222" y="167" width="80" height="20" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="262" y="180.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">58% (29/50)</text>
+
+  <rect x="358" y="84" width="80" height="20" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="398" y="97.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">92% (46/50)</text>
+
+  <rect x="494" y="84" width="80" height="20" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="534" y="97.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">96% (48/50)</text>
+
+  <rect x="628" y="84" width="84" height="20" rx="5" fill="#0F172A"/>
+  <text x="670" y="97.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#FFFFFF">98% (49/50)</text>
+
+  <!-- X-Axis Labels -->
+  <text x="126" y="349" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">v0</text>
+  <text x="126" y="364" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">Baseline</text>
+  <text x="126" y="378" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#94A3B8">19.9 steps</text>
+
+  <text x="262" y="349" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">v1</text>
+  <text x="262" y="364" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">+Batch / Wait / L1–4</text>
+  <text x="262" y="378" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#94A3B8">13.4 steps</text>
+
+  <text x="398" y="349" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">v2</text>
+  <text x="398" y="364" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">+Scroll / Details / L5–7</text>
+  <text x="398" y="378" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#94A3B8">11.6 steps</text>
+
+  <text x="534" y="349" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">v3</text>
+  <text x="534" y="364" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">+Hold / Re-expand / L8–9</text>
+  <text x="534" y="378" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#94A3B8">11.6 steps</text>
+
+  <text x="670" y="349" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">v4</text>
+  <text x="670" y="364" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">+Modal Scope / L10</text>
+  <text x="670" y="378" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#94A3B8">11.3 steps</text>
+
+  <!-- Right KPI Column (4 equal cards aligned top-to-bottom with Chart Panel: y=76..392, h=316) -->
+  <!-- Card 1 -->
+  <rect x="760" y="76" width="168" height="70" rx="10" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="776" y="106" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#2563EB">+64 pp</text>
+  <text x="776" y="128" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#1E40AF">Trusted (34% → 98%)</text>
+
+  <!-- Card 2 -->
+  <rect x="760" y="158" width="168" height="70" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="776" y="188" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">100% <tspan fill="#94A3B8" font-weight="400">/</tspan> 96%</text>
+  <text x="776" y="210" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">Dev 25 / Held-Out Val 25</text>
+
+  <!-- Card 3 -->
+  <rect x="760" y="240" width="168" height="70" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="776" y="270" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">-43% steps</text>
+  <text x="776" y="292" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">19.9 → 11.3 · -39% time</text>
+
+  <!-- Card 4 -->
+  <rect x="760" y="322" width="168" height="70" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="776" y="352" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">250 traces</text>
+  <text x="776" y="374" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">10 verified TraceRoot jobs</text>
+</svg>
